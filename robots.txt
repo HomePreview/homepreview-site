@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://homepreview.github.io/homepreview-site/sitemap.xml
