@@ -22,7 +22,7 @@ HomePreview shows your home as a detailed, realistic 3D model that you can explo
 
 *Preview of a sample house in the HomePreview 3D view: a modern house with a dark roof, wood cladding and a terrace. The facade changes from warm white to sage green, terracotta and sand, and back to warm white.*
 
-*Preview of a sample house, work in progress: the facade changes color.*
+*Preview of a sample house: the facade changes color.*
 
 *What it does*
 
@@ -66,15 +66,13 @@ Place furniture from the library, from simple shapes or from your own 3D models,
 
 Hide the roof or a floor, lock parts you don't want to change, keep named versions and go back to an earlier one at any time.
 
-*Coming next*
+*More features*
 
-### What we are working on next.
+### Start from your plans, see the surroundings, chat with Claude.
 
-These features are planned and not available yet.
+#### Change your house by chatting with Claude
 
-#### Change your house by chatting with Claude Planned
-
-Planned for the website: you connect your own Claude account to HomePreview as a connector and describe changes in the Claude app, for example “paint the living room walls light green”. The changes then show up in the 3D view. Everything will also work by hand, without Claude.
+Connect your own Claude account to HomePreview as a connector and describe changes in the Claude app, for example “paint the living room walls light green”. The changes then show up in the 3D view. Everything also works by hand, without Claude.
 
 Example
 
@@ -86,15 +84,15 @@ In HomePreview
 
 The living room walls turn light green in the 3D view.
 
-#### Start from your plans Planned
+#### Start from your plans
 
-Bring in a floor plan as a PDF, DWG or DXF file. HomePreview will propose a 3D model from it, and you review the proposal before it is applied. When a new version of the plan arrives, you check the differences one by one.
+Bring in a floor plan as a PDF, DWG or DXF file. HomePreview proposes a 3D model from it, and you review the proposal before it is applied. When a new version of the plan arrives, you check the differences one by one.
 
-#### See the surroundings Planned
+#### See the surroundings
 
 Load the land, buildings, roads and trees around the plot, so the home sits in its real setting.
 
-#### Objects from a product link or a photo Planned
+#### Objects from a product link or a photo
 
 Add furniture and objects from a product page or a photo.
 
@@ -130,7 +128,7 @@ For construction companies, architects, planners and designers who want customer
 
 #### 1. Start your model
 
-Start with an empty plot and build up the house. Starting from a building plan (PDF, DWG or DXF) is planned.
+Start with an empty plot and build up the house, or start from a building plan (PDF, DWG or DXF).
 
 #### 2. Make it yours
 
@@ -150,7 +148,7 @@ HomePreview is made by two people. It started while building a house, when we wa
 
 ### Take a first look at your home.
 
-HomePreview is in development. Ask for early access if you want to plan your own home with it, or get in touch if you would like to show your ideas to customers.
+Contact us if you want to plan your own home with HomePreview, or if you would like to show your ideas to customers.
 
 ---
 
@@ -170,7 +168,7 @@ HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erku
 
 *Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.*
 
-*Vorschau eines Beispielhauses, Zwischenstand: Die Fassade wechselt die Farbe.*
+*Vorschau eines Beispielhauses: Die Fassade wechselt die Farbe.*
 
 *Funktionen*
 
@@ -214,15 +212,13 @@ Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 
 
 Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.
 
-*Als Nächstes*
+*Weitere Funktionen*
 
-### Woran wir als Nächstes arbeiten.
+### Mit Ihren Plänen beginnen, die Umgebung sehen, mit Claude chatten.
 
-Diese Funktionen sind geplant und noch nicht verfügbar.
+#### Ihr Haus im Chat mit Claude ändern
 
-#### Ihr Haus im Chat mit Claude ändern Geplant
-
-Für die Website geplant: Sie verbinden Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles wird auch von Hand funktionieren, ohne Claude.
+Verbinden Sie Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Sie Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles funktioniert auch von Hand, ohne Claude.
 
 Beispiel
 
@@ -234,15 +230,15 @@ In HomePreview
 
 Die Wände im Wohnzimmer werden in der 3D-Ansicht hellgrün.
 
-#### Mit Ihren Plänen beginnen Geplant
+#### Mit Ihren Plänen beginnen
 
-Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview wird daraus ein 3D-Modell vorschlagen, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
+Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview schlägt daraus ein 3D-Modell vor, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
 
-#### Die Umgebung sehen Geplant
+#### Die Umgebung sehen
 
 Laden Sie das Gelände, die Gebäude, Straßen und Bäume rund um das Grundstück, damit das Zuhause in seiner echten Umgebung steht.
 
-#### Objekte von einem Produktlink oder aus einem Foto Geplant
+#### Objekte von einem Produktlink oder aus einem Foto
 
 Fügen Sie Möbel und Objekte von einer Produktseite oder aus einem Foto hinzu.
 
@@ -278,7 +274,7 @@ Für Baufirmen, Architektinnen und Architekten, Planerinnen und Planer sowie Des
 
 #### 1. Modell anlegen
 
-Beginnen Sie mit einem leeren Grundstück und bauen Sie das Haus auf. Der Start mit einem Bauplan (PDF, DWG oder DXF) ist geplant.
+Beginnen Sie mit einem leeren Grundstück und bauen Sie das Haus auf, oder starten Sie mit einem Bauplan (PDF, DWG oder DXF).
 
 #### 2. Nach Ihren Vorstellungen gestalten
 
@@ -298,7 +294,7 @@ HomePreview wird von zwei Menschen gemacht. Es begann beim Bau eines Hauses, als
 
 ### Werfen Sie einen ersten Blick auf Ihr Zuhause.
 
-HomePreview ist in Entwicklung. Fragen Sie nach frühem Zugang, wenn Sie damit Ihr eigenes Zuhause planen möchten, oder nehmen Sie Kontakt auf, wenn Sie Ihren Kunden Ihre Ideen zeigen möchten.
+Nehmen Sie Kontakt auf, wenn Sie mit HomePreview Ihr eigenes Zuhause planen möchten oder wenn Sie Ihren Kunden Ihre Ideen zeigen möchten.
 
 ---
 
@@ -314,13 +310,11 @@ Logos, icons, brand guidelines, graphics and the fact sheet for HomePreview, in 
 
 ### About HomePreview
 
-HomePreview shows a house and its garden as an exact, realistic 3D model that you can change in the browser. You can change walls, roofs, windows and rooms, place furniture and your own 3D models, compare colors and materials, draw the garden and walk through the house. It gives a detailed idea of what a home might look like and lets you adjust it. It is not a tool for making plans to build from. HomePreview is a web app in development.
+HomePreview shows a house and its garden as an exact, realistic 3D model that you can change in the browser. You can change walls, roofs, windows and rooms, place furniture and your own 3D models, compare colors and materials, draw the garden and walk through the house. It gives a detailed idea of what a home might look like and lets you adjust it. It is not a tool for making plans to build from. HomePreview is a web app that runs in the browser.
 
 ### Key facts
 
 - **Name:** HomePreview
-
-- **Status:** in development
 
 - **Type:** web app; the 3D view runs in the browser
 
@@ -357,15 +351,13 @@ All logo versions, including mono and print PDFs, are in the press kit. Please u
 - Layers and history: layers with groups, hide and lock; named versions; go back to an earlier version; compare two versions
 - Working together: organizations with invites, so several people can work on or look at the same projects
 
-### Planned
-
-These features are planned and not available yet:
+### More features
 
 - Plan import: read building plans (PDF, and DXF or DWG) and propose the model; you review it before it is applied
 - New plan versions: differences are shown on the house and in a list, and you accept them or keep your model one by one
 - Objects from a product link or a photo
 - Surroundings: with your agreement, the land around the plot with ground, buildings, roads and trees
-- Chat with Claude (optional): change the house with a sentence, a photo or a plan; see what changes and undo the turn. All manual functions will also work without Claude
+- Chat with Claude (optional): change the house with a sentence, a photo or a plan; see what changes and undo the turn. All manual functions also work without Claude
 - Photo updates: a photo proposes changes to the selected parts as a draft with before and after; you keep or drop it
 
 ### Who it is for
@@ -375,7 +367,7 @@ These features are planned and not available yet:
 
 ### Images
 
-Preview renders of sample houses, including design proposals for the interface, and an illustrative example of a modern family home. The preview renders show work in progress and can differ from the finished product.
+Preview renders of sample houses, including design proposals for the interface, and an illustrative example of a modern family home.
 
 *Overview of a sample house with garden and surroundings*
 
@@ -406,13 +398,11 @@ Logos, Icons, Markenrichtlinien, Grafiken und das Factsheet zu HomePreview, auf 
 
 ### Über HomePreview
 
-HomePreview zeigt ein Haus und seinen Garten als genaues, realistisches 3D-Modell, das Sie im Browser ändern können. Sie können Wände, Dächer, Fenster und Räume ändern, Möbel und eigene 3D-Modelle platzieren, Farben und Materialien vergleichen, den Garten zeichnen und durch das Haus gehen. Es gibt eine genaue Vorstellung davon, wie ein Zuhause aussehen könnte, und lässt Sie es anpassen. Es ist kein Werkzeug, um Baupläne zu erstellen. HomePreview ist eine Web-App in Entwicklung.
+HomePreview zeigt ein Haus und seinen Garten als genaues, realistisches 3D-Modell, das Sie im Browser ändern können. Sie können Wände, Dächer, Fenster und Räume ändern, Möbel und eigene 3D-Modelle platzieren, Farben und Materialien vergleichen, den Garten zeichnen und durch das Haus gehen. Es gibt eine genaue Vorstellung davon, wie ein Zuhause aussehen könnte, und lässt Sie es anpassen. Es ist kein Werkzeug, um Baupläne zu erstellen. HomePreview ist eine Web-App, die im Browser läuft.
 
 ### Fakten
 
 - **Name:** HomePreview
-
-- **Status:** in Entwicklung
 
 - **Art:** Web-App; die 3D-Ansicht läuft im Browser
 
@@ -449,9 +439,7 @@ Alle Logo-Versionen, auch einfarbige und PDFs für den Druck, sind in der Presse
 - Ebenen und Verlauf: Ebenen mit Gruppen, Ausblenden und Sperren; benannte Versionen; zu einer früheren Version zurückgehen; zwei Versionen vergleichen
 - Gemeinsam arbeiten: Organisationen mit Einladungen, damit mehrere Personen an denselben Projekten arbeiten oder sie ansehen können
 
-### Geplant
-
-Diese Funktionen sind geplant und noch nicht verfügbar:
+### Weitere Funktionen
 
 - Planimport: Baupläne (PDF sowie DXF oder DWG) lesen und das Modell vorschlagen; Sie prüfen es, bevor es übernommen wird
 - Neue Planversionen: Unterschiede werden am Haus und in einer Liste gezeigt; Sie übernehmen sie oder behalten Ihr Modell, einzeln
@@ -467,7 +455,7 @@ Diese Funktionen sind geplant und noch nicht verfügbar:
 
 ### Bilder
 
-Vorschau-Renderings von Beispielhäusern, darunter Designentwürfe für die Oberfläche, und ein illustratives Beispiel eines modernen Einfamilienhauses. Die Vorschau-Renderings zeigen einen Zwischenstand und können vom fertigen Produkt abweichen.
+Vorschau-Renderings von Beispielhäusern, darunter Designentwürfe für die Oberfläche, und ein illustratives Beispiel eines modernen Einfamilienhauses.
 
 *Überblick über ein Beispielhaus mit Garten und Umgebung*
 
@@ -538,7 +526,7 @@ These terms govern your use of the HomePreview website and the HomePreview app. 
 - Models, imported plans and AI suggestions can be inaccurate. Check anything that matters before you rely on it.
 - What you upload, and what you show to other people or customers, is your responsibility.
 - The optional chat with Claude is a service of another company, with its own terms.
-- HomePreview is in development and is provided as is.
+- HomePreview is provided as is.
 
 ### Who provides HomePreview
 
@@ -569,7 +557,7 @@ HomePreview can offer an optional chat with Claude. All manual functions work wi
 
 ### What HomePreview does not promise
 
-HomePreview is in development. Features can change, be added or be removed, and the app or the website may be unavailable at times. HomePreview is provided as is and as available. We do not promise that it is free of bugs, that it works on every device or browser, that models, imports or AI suggestions are accurate, or that it stays available. Keep your own copies of anything you need.
+Features can change, be added or be removed, and the app or the website may be unavailable at times. HomePreview is provided as is and as available. We do not promise that it is free of bugs, that it works on every device or browser, that models, imports or AI suggestions are accurate, or that it stays available. Keep your own copies of anything you need.
 
 ### Using HomePreview
 
@@ -601,7 +589,7 @@ Diese Bedingungen regeln Ihre Nutzung der HomePreview-Website und der HomePrevie
 - Modelle, importierte Pläne und KI-Vorschläge können ungenau sein. Prüfen Sie alles Wichtige, bevor Sie sich darauf verlassen.
 - Für das, was Sie hochladen, und für das, was Sie anderen Menschen oder Kunden zeigen, sind Sie selbst verantwortlich.
 - Der optionale Chat mit Claude ist ein Dienst eines anderen Unternehmens mit eigenen Bedingungen.
-- HomePreview ist in Entwicklung und wird so bereitgestellt, wie es ist.
+- HomePreview wird so bereitgestellt, wie es ist.
 
 ### Wer HomePreview bereitstellt
 
@@ -632,7 +620,7 @@ HomePreview kann einen optionalen Chat mit Claude anbieten. Alle manuellen Funkt
 
 ### Was HomePreview nicht verspricht
 
-HomePreview ist in Entwicklung. Funktionen können sich ändern, hinzukommen oder wegfallen, und die App oder die Website kann zeitweise nicht verfügbar sein. HomePreview wird so bereitgestellt, wie es ist und verfügbar ist. Wir versprechen nicht, dass es fehlerfrei ist, dass es auf jedem Gerät oder in jedem Browser funktioniert, dass Modelle, Importe oder KI-Vorschläge genau sind, oder dass es verfügbar bleibt. Bewahren Sie eigene Kopien von allem auf, was Sie brauchen.
+Funktionen können sich ändern, hinzukommen oder wegfallen, und die App oder die Website kann zeitweise nicht verfügbar sein. HomePreview wird so bereitgestellt, wie es ist und verfügbar ist. Wir versprechen nicht, dass es fehlerfrei ist, dass es auf jedem Gerät oder in jedem Browser funktioniert, dass Modelle, Importe oder KI-Vorschläge genau sind, oder dass es verfügbar bleibt. Bewahren Sie eigene Kopien von allem auf, was Sie brauchen.
 
 ### Nutzung von HomePreview
 
@@ -656,7 +644,7 @@ Source: [https://home-preview.org/privacy.html](https://home-preview.org/privacy
 
 Last updated: 28 December 2026
 
-This notice covers the HomePreview website and the HomePreview app. The short version: the website collects no personal data about you, and the app is still in development.
+This notice covers the HomePreview website and the HomePreview app. The short version: the website collects no personal data about you.
 
 ### Who is responsible
 
@@ -669,24 +657,24 @@ Email: [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
 
 ### The website
 
-This website is a static page. It sets no cookies, runs no analytics and collects no data about you. The Afacad web font it uses is served from this website itself, not from Google Fonts or any other font provider, so no connection is made and no data is sent to a third party for it.
+This website is a static page. It sets no cookies, runs no analytics and collects no data about you. If you choose English or German with the language switch, the site stores that choice locally in your browser and sends it nowhere. The Afacad web font it uses is served from this website itself, not from Google Fonts or any other font provider, so no connection is made and no data is sent to a third party for it.
 
 The site is hosted on GitHub Pages by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Like any web host, GitHub records technical details of each request (such as IP address, time, requested page and browser) in server logs to run and secure the service. We have no access to these logs. See GitHub's privacy statement for details.
 
 ### Emails to us
 
-If you email us, for example to ask about early access or for support, we use your email address and your message to read and answer it. We keep your message only as long as needed to answer it and to deal with any follow-up.
+If you email us, for example to ask a question or for support, we use your email address and your message to read and answer it. We keep your message only as long as needed to answer it and to deal with any follow-up.
 
 ### The app
 
-The HomePreview app is in development and is not publicly available yet. What we can say today:
+About the HomePreview app:
 
-- The planned product is a cloud version with accounts. You sign in with your email address, for example with a link sent by email or with Google. Your account holds your email address and the name you enter, and projects belong to organizations to which you can invite other people.
+- The product is a cloud version with accounts. You sign in with your email address, for example with a link sent by email or with Google. Your account holds your email address and the name you enter, and projects belong to organizations to which you can invite other people.
 - Projects, their history and the files you add to them, such as pictures, 3D models and plans, are stored online so that you and the people you invite can open them.
-- Plan import and loading the surroundings are planned for the cloud version and are not available there yet. For the surroundings, the app loads map data only after you agree: the address you search for goes to OpenStreetMap, and the place goes to the map services that provide the data, such as OpenStreetMap, basemap.at and the Austrian Federal Office of Metrology and Surveying (BEV).
-- The optional chat with Claude is not available in the cloud version yet. If you use it later, what you send to the chat is processed by Claude, a service of Anthropic, under Anthropic's own privacy policy.
+- When you load the surroundings, the app loads map data only after you agree: the address you search for goes to OpenStreetMap, and the place goes to the map services that provide the data, such as OpenStreetMap, basemap.at and the Austrian Federal Office of Metrology and Surveying (BEV).
+- If you use the optional chat with Claude, what you send to the chat is processed by Claude, a service of Anthropic, under Anthropic's own privacy policy.
 
-Some details are not decided yet, such as the hosting providers of the public app, how long data is kept, and how accounts and projects are deleted. We will update this notice with these details before the app is publicly available.
+This notice does not yet list some details, such as the hosting providers of the app, how long data is kept, and how accounts and projects are deleted. We will update this notice with these details.
 
 ### Your rights
 
@@ -700,7 +688,7 @@ Source: [https://home-preview.org/de/datenschutz.html](https://home-preview.org/
 
 Zuletzt aktualisiert: 28. Dezember 2026
 
-Diese Erklärung gilt für die HomePreview-Website und die HomePreview-App. Die Kurzfassung: Die Website erhebt keine personenbezogenen Daten über Sie, und die App ist noch in Entwicklung.
+Diese Erklärung gilt für die HomePreview-Website und die HomePreview-App. Die Kurzfassung: Die Website erhebt keine personenbezogenen Daten über Sie.
 
 ### Wer verantwortlich ist
 
@@ -713,24 +701,24 @@ E-Mail: [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
 
 ### Die Website
 
-Diese Website ist eine statische Seite. Sie setzt keine Cookies, verwendet keine Analysewerkzeuge und erhebt keine Daten über Sie. Die verwendete Schrift Afacad wird von dieser Website selbst ausgeliefert, nicht von Google Fonts oder einem anderen Schriftanbieter, daher wird dafür keine Verbindung aufgebaut und keine Daten an Dritte gesendet.
+Diese Website ist eine statische Seite. Sie setzt keine Cookies, verwendet keine Analysewerkzeuge und erhebt keine Daten über Sie. Wenn Sie mit dem Sprachschalter Englisch oder Deutsch wählen, speichert die Website diese Wahl lokal in Ihrem Browser und sendet sie nirgendwohin. Die verwendete Schrift Afacad wird von dieser Website selbst ausgeliefert, nicht von Google Fonts oder einem anderen Schriftanbieter, daher wird dafür keine Verbindung aufgebaut und keine Daten an Dritte gesendet.
 
 Die Website wird auf GitHub Pages von GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, gehostet. Wie jeder Webhoster zeichnet GitHub technische Details jeder Anfrage (etwa IP-Adresse, Zeit, aufgerufene Seite und Browser) in Server-Logs auf, um den Dienst zu betreiben und zu sichern. Wir haben keinen Zugriff auf diese Logs. Details finden Sie in der Datenschutzerklärung von GitHub.
 
 ### E-Mails an uns
 
-Wenn Sie uns eine E-Mail schreiben, etwa um nach frühem Zugang zu fragen oder um Hilfe zu bitten, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht, um sie zu lesen und zu beantworten. Wir bewahren Ihre Nachricht nur so lange auf, wie es für die Beantwortung und für etwaige Rückfragen nötig ist.
+Wenn Sie uns eine E-Mail schreiben, etwa um eine Frage zu stellen oder um Hilfe zu bitten, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht, um sie zu lesen und zu beantworten. Wir bewahren Ihre Nachricht nur so lange auf, wie es für die Beantwortung und für etwaige Rückfragen nötig ist.
 
 ### Die App
 
-Die HomePreview-App ist in Entwicklung und noch nicht öffentlich verfügbar. Was wir heute sagen können:
+Zur HomePreview-App:
 
-- Das geplante Produkt ist eine Cloud-Version mit Konten. Sie melden sich mit Ihrer E-Mail-Adresse an, etwa mit einem per E-Mail gesendeten Link oder mit Google. Ihr Konto enthält Ihre E-Mail-Adresse und den Namen, den Sie eingeben, und Projekte gehören zu Organisationen, in die Sie andere Personen einladen können.
+- Das Produkt ist eine Cloud-Version mit Konten. Sie melden sich mit Ihrer E-Mail-Adresse an, etwa mit einem per E-Mail gesendeten Link oder mit Google. Ihr Konto enthält Ihre E-Mail-Adresse und den Namen, den Sie eingeben, und Projekte gehören zu Organisationen, in die Sie andere Personen einladen können.
 - Projekte, ihr Verlauf und die Dateien, die Sie ihnen hinzufügen, etwa Bilder, 3D-Modelle und Pläne, werden online gespeichert, damit Sie und die eingeladenen Personen sie öffnen können.
-- Der Planimport und das Laden der Umgebung sind für die Cloud-Version geplant und dort noch nicht verfügbar. Für die Umgebung lädt die App Kartendaten nur, wenn Sie zustimmen: Die gesuchte Adresse geht an OpenStreetMap, und der Ort geht an die Kartendienste, die die Daten bereitstellen, etwa OpenStreetMap, basemap.at und das Bundesamt für Eich- und Vermessungswesen (BEV).
-- Der optionale Chat mit Claude ist in der Cloud-Version noch nicht verfügbar. Wenn Sie ihn später nutzen, wird das, was Sie an den Chat senden, von Claude verarbeitet, einem Dienst von Anthropic, nach der eigenen Datenschutzerklärung von Anthropic.
+- Wenn Sie die Umgebung laden, lädt die App Kartendaten nur, wenn Sie zustimmen: Die gesuchte Adresse geht an OpenStreetMap, und der Ort geht an die Kartendienste, die die Daten bereitstellen, etwa OpenStreetMap, basemap.at und das Bundesamt für Eich- und Vermessungswesen (BEV).
+- Wenn Sie den optionalen Chat mit Claude nutzen, wird das, was Sie an den Chat senden, von Claude verarbeitet, einem Dienst von Anthropic, nach der eigenen Datenschutzerklärung von Anthropic.
 
-Einige Details sind noch nicht entschieden, etwa die Hosting-Anbieter der öffentlichen App, wie lange Daten aufbewahrt werden und wie Konten und Projekte gelöscht werden. Wir aktualisieren diese Erklärung mit diesen Details, bevor die App öffentlich verfügbar ist.
+Einige Details nennt diese Erklärung noch nicht, etwa die Hosting-Anbieter der App, wie lange Daten aufbewahrt werden und wie Konten und Projekte gelöscht werden. Wir aktualisieren diese Erklärung mit diesen Details.
 
 ### Ihre Rechte
 

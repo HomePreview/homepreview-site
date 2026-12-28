@@ -8,13 +8,11 @@ Logos, icons, brand guidelines, graphics and the fact sheet for HomePreview, in 
 
 ## About HomePreview
 
-HomePreview shows a house and its garden as an exact, realistic 3D model that you can change in the browser. You can change walls, roofs, windows and rooms, place furniture and your own 3D models, compare colors and materials, draw the garden and walk through the house. It gives a detailed idea of what a home might look like and lets you adjust it. It is not a tool for making plans to build from. HomePreview is a web app in development.
+HomePreview shows a house and its garden as an exact, realistic 3D model that you can change in the browser. You can change walls, roofs, windows and rooms, place furniture and your own 3D models, compare colors and materials, draw the garden and walk through the house. It gives a detailed idea of what a home might look like and lets you adjust it. It is not a tool for making plans to build from. HomePreview is a web app that runs in the browser.
 
 ## Key facts
 
 - **Name:** HomePreview
-
-- **Status:** in development
 
 - **Type:** web app; the 3D view runs in the browser
 
@@ -51,15 +49,13 @@ All logo versions, including mono and print PDFs, are in the press kit. Please u
 - Layers and history: layers with groups, hide and lock; named versions; go back to an earlier version; compare two versions
 - Working together: organizations with invites, so several people can work on or look at the same projects
 
-## Planned
-
-These features are planned and not available yet:
+## More features
 
 - Plan import: read building plans (PDF, and DXF or DWG) and propose the model; you review it before it is applied
 - New plan versions: differences are shown on the house and in a list, and you accept them or keep your model one by one
 - Objects from a product link or a photo
 - Surroundings: with your agreement, the land around the plot with ground, buildings, roads and trees
-- Chat with Claude (optional): change the house with a sentence, a photo or a plan; see what changes and undo the turn. All manual functions will also work without Claude
+- Chat with Claude (optional): change the house with a sentence, a photo or a plan; see what changes and undo the turn. All manual functions also work without Claude
 - Photo updates: a photo proposes changes to the selected parts as a draft with before and after; you keep or drop it
 
 ## Who it is for
@@ -69,7 +65,7 @@ These features are planned and not available yet:
 
 ## Images
 
-Preview renders of sample houses, including design proposals for the interface, and an illustrative example of a modern family home. The preview renders show work in progress and can differ from the finished product.
+Preview renders of sample houses, including design proposals for the interface, and an illustrative example of a modern family home.
 
 *Overview of a sample house with garden and surroundings*
 

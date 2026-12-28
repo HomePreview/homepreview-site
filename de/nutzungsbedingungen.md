@@ -12,7 +12,7 @@ Diese Bedingungen regeln Ihre Nutzung der HomePreview-Website und der HomePrevie
 - Modelle, importierte Pläne und KI-Vorschläge können ungenau sein. Prüfen Sie alles Wichtige, bevor Sie sich darauf verlassen.
 - Für das, was Sie hochladen, und für das, was Sie anderen Menschen oder Kunden zeigen, sind Sie selbst verantwortlich.
 - Der optionale Chat mit Claude ist ein Dienst eines anderen Unternehmens mit eigenen Bedingungen.
-- HomePreview ist in Entwicklung und wird so bereitgestellt, wie es ist.
+- HomePreview wird so bereitgestellt, wie es ist.
 
 ## Wer HomePreview bereitstellt
 
@@ -43,7 +43,7 @@ HomePreview kann einen optionalen Chat mit Claude anbieten. Alle manuellen Funkt
 
 ## Was HomePreview nicht verspricht
 
-HomePreview ist in Entwicklung. Funktionen können sich ändern, hinzukommen oder wegfallen, und die App oder die Website kann zeitweise nicht verfügbar sein. HomePreview wird so bereitgestellt, wie es ist und verfügbar ist. Wir versprechen nicht, dass es fehlerfrei ist, dass es auf jedem Gerät oder in jedem Browser funktioniert, dass Modelle, Importe oder KI-Vorschläge genau sind, oder dass es verfügbar bleibt. Bewahren Sie eigene Kopien von allem auf, was Sie brauchen.
+Funktionen können sich ändern, hinzukommen oder wegfallen, und die App oder die Website kann zeitweise nicht verfügbar sein. HomePreview wird so bereitgestellt, wie es ist und verfügbar ist. Wir versprechen nicht, dass es fehlerfrei ist, dass es auf jedem Gerät oder in jedem Browser funktioniert, dass Modelle, Importe oder KI-Vorschläge genau sind, oder dass es verfügbar bleibt. Bewahren Sie eigene Kopien von allem auf, was Sie brauchen.
 
 ## Nutzung von HomePreview
 

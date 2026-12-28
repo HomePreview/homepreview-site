@@ -12,7 +12,7 @@ HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erku
 
 *Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.*
 
-*Vorschau eines Beispielhauses, Zwischenstand: Die Fassade wechselt die Farbe.*
+*Vorschau eines Beispielhauses: Die Fassade wechselt die Farbe.*
 
 *Funktionen*
 
@@ -56,15 +56,13 @@ Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 
 
 Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.
 
-*Als Nächstes*
+*Weitere Funktionen*
 
-## Woran wir als Nächstes arbeiten.
+## Mit Ihren Plänen beginnen, die Umgebung sehen, mit Claude chatten.
 
-Diese Funktionen sind geplant und noch nicht verfügbar.
+### Ihr Haus im Chat mit Claude ändern
 
-### Ihr Haus im Chat mit Claude ändern Geplant
-
-Für die Website geplant: Sie verbinden Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles wird auch von Hand funktionieren, ohne Claude.
+Verbinden Sie Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Sie Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles funktioniert auch von Hand, ohne Claude.
 
 Beispiel
 
@@ -76,15 +74,15 @@ In HomePreview
 
 Die Wände im Wohnzimmer werden in der 3D-Ansicht hellgrün.
 
-### Mit Ihren Plänen beginnen Geplant
+### Mit Ihren Plänen beginnen
 
-Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview wird daraus ein 3D-Modell vorschlagen, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
+Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview schlägt daraus ein 3D-Modell vor, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
 
-### Die Umgebung sehen Geplant
+### Die Umgebung sehen
 
 Laden Sie das Gelände, die Gebäude, Straßen und Bäume rund um das Grundstück, damit das Zuhause in seiner echten Umgebung steht.
 
-### Objekte von einem Produktlink oder aus einem Foto Geplant
+### Objekte von einem Produktlink oder aus einem Foto
 
 Fügen Sie Möbel und Objekte von einer Produktseite oder aus einem Foto hinzu.
 
@@ -120,7 +118,7 @@ Für Baufirmen, Architektinnen und Architekten, Planerinnen und Planer sowie Des
 
 ### 1. Modell anlegen
 
-Beginnen Sie mit einem leeren Grundstück und bauen Sie das Haus auf. Der Start mit einem Bauplan (PDF, DWG oder DXF) ist geplant.
+Beginnen Sie mit einem leeren Grundstück und bauen Sie das Haus auf, oder starten Sie mit einem Bauplan (PDF, DWG oder DXF).
 
 ### 2. Nach Ihren Vorstellungen gestalten
 
@@ -140,7 +138,7 @@ HomePreview wird von zwei Menschen gemacht. Es begann beim Bau eines Hauses, als
 
 ## Werfen Sie einen ersten Blick auf Ihr Zuhause.
 
-HomePreview ist in Entwicklung. Fragen Sie nach frühem Zugang, wenn Sie damit Ihr eigenes Zuhause planen möchten, oder nehmen Sie Kontakt auf, wenn Sie Ihren Kunden Ihre Ideen zeigen möchten.
+Nehmen Sie Kontakt auf, wenn Sie mit HomePreview Ihr eigenes Zuhause planen möchten oder wenn Sie Ihren Kunden Ihre Ideen zeigen möchten.
 
 ---
 

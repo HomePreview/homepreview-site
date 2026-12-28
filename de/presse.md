@@ -8,13 +8,11 @@ Logos, Icons, Markenrichtlinien, Grafiken und das Factsheet zu HomePreview, auf 
 
 ## Über HomePreview
 
-HomePreview zeigt ein Haus und seinen Garten als genaues, realistisches 3D-Modell, das Sie im Browser ändern können. Sie können Wände, Dächer, Fenster und Räume ändern, Möbel und eigene 3D-Modelle platzieren, Farben und Materialien vergleichen, den Garten zeichnen und durch das Haus gehen. Es gibt eine genaue Vorstellung davon, wie ein Zuhause aussehen könnte, und lässt Sie es anpassen. Es ist kein Werkzeug, um Baupläne zu erstellen. HomePreview ist eine Web-App in Entwicklung.
+HomePreview zeigt ein Haus und seinen Garten als genaues, realistisches 3D-Modell, das Sie im Browser ändern können. Sie können Wände, Dächer, Fenster und Räume ändern, Möbel und eigene 3D-Modelle platzieren, Farben und Materialien vergleichen, den Garten zeichnen und durch das Haus gehen. Es gibt eine genaue Vorstellung davon, wie ein Zuhause aussehen könnte, und lässt Sie es anpassen. Es ist kein Werkzeug, um Baupläne zu erstellen. HomePreview ist eine Web-App, die im Browser läuft.
 
 ## Fakten
 
 - **Name:** HomePreview
-
-- **Status:** in Entwicklung
 
 - **Art:** Web-App; die 3D-Ansicht läuft im Browser
 
@@ -51,9 +49,7 @@ Alle Logo-Versionen, auch einfarbige und PDFs für den Druck, sind in der Presse
 - Ebenen und Verlauf: Ebenen mit Gruppen, Ausblenden und Sperren; benannte Versionen; zu einer früheren Version zurückgehen; zwei Versionen vergleichen
 - Gemeinsam arbeiten: Organisationen mit Einladungen, damit mehrere Personen an denselben Projekten arbeiten oder sie ansehen können
 
-## Geplant
-
-Diese Funktionen sind geplant und noch nicht verfügbar:
+## Weitere Funktionen
 
 - Planimport: Baupläne (PDF sowie DXF oder DWG) lesen und das Modell vorschlagen; Sie prüfen es, bevor es übernommen wird
 - Neue Planversionen: Unterschiede werden am Haus und in einer Liste gezeigt; Sie übernehmen sie oder behalten Ihr Modell, einzeln
@@ -69,7 +65,7 @@ Diese Funktionen sind geplant und noch nicht verfügbar:
 
 ## Bilder
 
-Vorschau-Renderings von Beispielhäusern, darunter Designentwürfe für die Oberfläche, und ein illustratives Beispiel eines modernen Einfamilienhauses. Die Vorschau-Renderings zeigen einen Zwischenstand und können vom fertigen Produkt abweichen.
+Vorschau-Renderings von Beispielhäusern, darunter Designentwürfe für die Oberfläche, und ein illustratives Beispiel eines modernen Einfamilienhauses.
 
 *Überblick über ein Beispielhaus mit Garten und Umgebung*
 

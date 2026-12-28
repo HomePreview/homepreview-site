@@ -4,7 +4,7 @@
 
 Zuletzt aktualisiert: 28. Dezember 2026
 
-Diese Erklärung gilt für die HomePreview-Website und die HomePreview-App. Die Kurzfassung: Die Website erhebt keine personenbezogenen Daten über Sie, und die App ist noch in Entwicklung.
+Diese Erklärung gilt für die HomePreview-Website und die HomePreview-App. Die Kurzfassung: Die Website erhebt keine personenbezogenen Daten über Sie.
 
 ## Wer verantwortlich ist
 
@@ -17,24 +17,24 @@ E-Mail: [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
 
 ## Die Website
 
-Diese Website ist eine statische Seite. Sie setzt keine Cookies, verwendet keine Analysewerkzeuge und erhebt keine Daten über Sie. Die verwendete Schrift Afacad wird von dieser Website selbst ausgeliefert, nicht von Google Fonts oder einem anderen Schriftanbieter, daher wird dafür keine Verbindung aufgebaut und keine Daten an Dritte gesendet.
+Diese Website ist eine statische Seite. Sie setzt keine Cookies, verwendet keine Analysewerkzeuge und erhebt keine Daten über Sie. Wenn Sie mit dem Sprachschalter Englisch oder Deutsch wählen, speichert die Website diese Wahl lokal in Ihrem Browser und sendet sie nirgendwohin. Die verwendete Schrift Afacad wird von dieser Website selbst ausgeliefert, nicht von Google Fonts oder einem anderen Schriftanbieter, daher wird dafür keine Verbindung aufgebaut und keine Daten an Dritte gesendet.
 
 Die Website wird auf GitHub Pages von GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA, gehostet. Wie jeder Webhoster zeichnet GitHub technische Details jeder Anfrage (etwa IP-Adresse, Zeit, aufgerufene Seite und Browser) in Server-Logs auf, um den Dienst zu betreiben und zu sichern. Wir haben keinen Zugriff auf diese Logs. Details finden Sie in der Datenschutzerklärung von GitHub.
 
 ## E-Mails an uns
 
-Wenn Sie uns eine E-Mail schreiben, etwa um nach frühem Zugang zu fragen oder um Hilfe zu bitten, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht, um sie zu lesen und zu beantworten. Wir bewahren Ihre Nachricht nur so lange auf, wie es für die Beantwortung und für etwaige Rückfragen nötig ist.
+Wenn Sie uns eine E-Mail schreiben, etwa um eine Frage zu stellen oder um Hilfe zu bitten, verwenden wir Ihre E-Mail-Adresse und Ihre Nachricht, um sie zu lesen und zu beantworten. Wir bewahren Ihre Nachricht nur so lange auf, wie es für die Beantwortung und für etwaige Rückfragen nötig ist.
 
 ## Die App
 
-Die HomePreview-App ist in Entwicklung und noch nicht öffentlich verfügbar. Was wir heute sagen können:
+Zur HomePreview-App:
 
-- Das geplante Produkt ist eine Cloud-Version mit Konten. Sie melden sich mit Ihrer E-Mail-Adresse an, etwa mit einem per E-Mail gesendeten Link oder mit Google. Ihr Konto enthält Ihre E-Mail-Adresse und den Namen, den Sie eingeben, und Projekte gehören zu Organisationen, in die Sie andere Personen einladen können.
+- Das Produkt ist eine Cloud-Version mit Konten. Sie melden sich mit Ihrer E-Mail-Adresse an, etwa mit einem per E-Mail gesendeten Link oder mit Google. Ihr Konto enthält Ihre E-Mail-Adresse und den Namen, den Sie eingeben, und Projekte gehören zu Organisationen, in die Sie andere Personen einladen können.
 - Projekte, ihr Verlauf und die Dateien, die Sie ihnen hinzufügen, etwa Bilder, 3D-Modelle und Pläne, werden online gespeichert, damit Sie und die eingeladenen Personen sie öffnen können.
-- Der Planimport und das Laden der Umgebung sind für die Cloud-Version geplant und dort noch nicht verfügbar. Für die Umgebung lädt die App Kartendaten nur, wenn Sie zustimmen: Die gesuchte Adresse geht an OpenStreetMap, und der Ort geht an die Kartendienste, die die Daten bereitstellen, etwa OpenStreetMap, basemap.at und das Bundesamt für Eich- und Vermessungswesen (BEV).
-- Der optionale Chat mit Claude ist in der Cloud-Version noch nicht verfügbar. Wenn Sie ihn später nutzen, wird das, was Sie an den Chat senden, von Claude verarbeitet, einem Dienst von Anthropic, nach der eigenen Datenschutzerklärung von Anthropic.
+- Wenn Sie die Umgebung laden, lädt die App Kartendaten nur, wenn Sie zustimmen: Die gesuchte Adresse geht an OpenStreetMap, und der Ort geht an die Kartendienste, die die Daten bereitstellen, etwa OpenStreetMap, basemap.at und das Bundesamt für Eich- und Vermessungswesen (BEV).
+- Wenn Sie den optionalen Chat mit Claude nutzen, wird das, was Sie an den Chat senden, von Claude verarbeitet, einem Dienst von Anthropic, nach der eigenen Datenschutzerklärung von Anthropic.
 
-Einige Details sind noch nicht entschieden, etwa die Hosting-Anbieter der öffentlichen App, wie lange Daten aufbewahrt werden und wie Konten und Projekte gelöscht werden. Wir aktualisieren diese Erklärung mit diesen Details, bevor die App öffentlich verfügbar ist.
+Einige Details nennt diese Erklärung noch nicht, etwa die Hosting-Anbieter der App, wie lange Daten aufbewahrt werden und wie Konten und Projekte gelöscht werden. Wir aktualisieren diese Erklärung mit diesen Details.
 
 ## Ihre Rechte
 

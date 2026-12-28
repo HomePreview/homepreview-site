@@ -12,7 +12,7 @@ HomePreview shows your home as a detailed, realistic 3D model that you can explo
 
 *Preview of a sample house in the HomePreview 3D view: a modern house with a dark roof, wood cladding and a terrace. The facade changes from warm white to sage green, terracotta and sand, and back to warm white.*
 
-*Preview of a sample house, work in progress: the facade changes color.*
+*Preview of a sample house: the facade changes color.*
 
 *What it does*
 
@@ -56,15 +56,13 @@ Place furniture from the library, from simple shapes or from your own 3D models,
 
 Hide the roof or a floor, lock parts you don't want to change, keep named versions and go back to an earlier one at any time.
 
-*Coming next*
+*More features*
 
-## What we are working on next.
+## Start from your plans, see the surroundings, chat with Claude.
 
-These features are planned and not available yet.
+### Change your house by chatting with Claude
 
-### Change your house by chatting with Claude Planned
-
-Planned for the website: you connect your own Claude account to HomePreview as a connector and describe changes in the Claude app, for example “paint the living room walls light green”. The changes then show up in the 3D view. Everything will also work by hand, without Claude.
+Connect your own Claude account to HomePreview as a connector and describe changes in the Claude app, for example “paint the living room walls light green”. The changes then show up in the 3D view. Everything also works by hand, without Claude.
 
 Example
 
@@ -76,15 +74,15 @@ In HomePreview
 
 The living room walls turn light green in the 3D view.
 
-### Start from your plans Planned
+### Start from your plans
 
-Bring in a floor plan as a PDF, DWG or DXF file. HomePreview will propose a 3D model from it, and you review the proposal before it is applied. When a new version of the plan arrives, you check the differences one by one.
+Bring in a floor plan as a PDF, DWG or DXF file. HomePreview proposes a 3D model from it, and you review the proposal before it is applied. When a new version of the plan arrives, you check the differences one by one.
 
-### See the surroundings Planned
+### See the surroundings
 
 Load the land, buildings, roads and trees around the plot, so the home sits in its real setting.
 
-### Objects from a product link or a photo Planned
+### Objects from a product link or a photo
 
 Add furniture and objects from a product page or a photo.
 
@@ -120,7 +118,7 @@ For construction companies, architects, planners and designers who want customer
 
 ### 1. Start your model
 
-Start with an empty plot and build up the house. Starting from a building plan (PDF, DWG or DXF) is planned.
+Start with an empty plot and build up the house, or start from a building plan (PDF, DWG or DXF).
 
 ### 2. Make it yours
 
@@ -140,7 +138,7 @@ HomePreview is made by two people. It started while building a house, when we wa
 
 ## Take a first look at your home.
 
-HomePreview is in development. Ask for early access if you want to plan your own home with it, or get in touch if you would like to show your ideas to customers.
+Contact us if you want to plan your own home with HomePreview, or if you would like to show your ideas to customers.
 
 ---
 

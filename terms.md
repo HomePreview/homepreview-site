@@ -12,7 +12,7 @@ These terms govern your use of the HomePreview website and the HomePreview app. 
 - Models, imported plans and AI suggestions can be inaccurate. Check anything that matters before you rely on it.
 - What you upload, and what you show to other people or customers, is your responsibility.
 - The optional chat with Claude is a service of another company, with its own terms.
-- HomePreview is in development and is provided as is.
+- HomePreview is provided as is.
 
 ## Who provides HomePreview
 
@@ -43,7 +43,7 @@ HomePreview can offer an optional chat with Claude. All manual functions work wi
 
 ## What HomePreview does not promise
 
-HomePreview is in development. Features can change, be added or be removed, and the app or the website may be unavailable at times. HomePreview is provided as is and as available. We do not promise that it is free of bugs, that it works on every device or browser, that models, imports or AI suggestions are accurate, or that it stays available. Keep your own copies of anything you need.
+Features can change, be added or be removed, and the app or the website may be unavailable at times. HomePreview is provided as is and as available. We do not promise that it is free of bugs, that it works on every device or browser, that models, imports or AI suggestions are accurate, or that it stays available. Keep your own copies of anything you need.
 
 ## Using HomePreview
 
