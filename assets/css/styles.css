@@ -139,6 +139,7 @@ p { text-wrap: pretty; }
 .btn-light:hover { background: var(--white); }
 .btn-small { min-height: 42px; padding: 8px 18px; font-size: 17px; }
 .btn svg { width: 18px; height: 18px; flex: none; }
+.nowrap { white-space: nowrap; }
 
 /* Hero */
 .hero { padding: 64px 0 56px; overflow: hidden; }
