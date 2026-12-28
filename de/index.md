@@ -104,6 +104,7 @@ Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: Probiere
 - Probieren Sie Möbel und Aufteilungen in den Räumen aus, mit echten Größen.
 - Gehen Sie durch das Ergebnis und betrachten Sie es zu verschiedenen Tageszeiten.
 - Behalten Sie Versionen Ihrer Ideen und kehren Sie jederzeit zurück.
+- Entwickeln Sie Ideen mit KI und probieren Sie sie aus: Holen Sie sich Vorschläge und passen Sie Farben, Materialien oder Räume an.
 - Teilen Sie einen Link mit der Familie, damit sie das Modell ansehen kann.
 
 *Für Profis*
@@ -116,6 +117,7 @@ Für Baufirmen, Architektinnen und Architekten, Planerinnen und Planer sowie Des
 - Zeigen Sie Alternativen nebeneinander, etwa Fassadenfarben und Materialien.
 - Gehen Sie mit Ihren Kunden durch die Räume und um das Haus.
 - Passen Sie den Entwurf im Gespräch an und behalten Sie jede Version.
+- Entwickeln Sie mit KI verschiedene Varianten, probieren Sie Vorschläge aus und ändern Sie das Modell direkt.
 - Teilen Sie einen Link mit Ihren Kunden, damit sie Ihre Arbeit ansehen können.
 
 *So funktioniert es*

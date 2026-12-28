@@ -114,6 +114,7 @@ Whether you are building, renovating, redesigning a room or planning the garden:
 - Try furniture and layouts in the rooms, with real sizes.
 - Walk through the result and look at it at different times of day.
 - Keep versions of your ideas and go back whenever you want.
+- Brainstorm and try out ideas with AI: ask for suggestions and adjust colors, materials or rooms.
 - Share a link with family so they can look at the model.
 
 *For professionals*
@@ -126,6 +127,7 @@ For construction companies, architects, planners and designers who want customer
 - Show alternatives side by side, such as facade colors and materials.
 - Walk customers through the rooms and the outside.
 - Adjust the design while you talk, and keep each version.
+- Brainstorm options with AI, try out suggestions and alter the model on the spot.
 - Share a link with customers so they can view your work.
 
 *How it works*
@@ -266,6 +268,7 @@ Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: Probiere
 - Probieren Sie Möbel und Aufteilungen in den Räumen aus, mit echten Größen.
 - Gehen Sie durch das Ergebnis und betrachten Sie es zu verschiedenen Tageszeiten.
 - Behalten Sie Versionen Ihrer Ideen und kehren Sie jederzeit zurück.
+- Entwickeln Sie Ideen mit KI und probieren Sie sie aus: Holen Sie sich Vorschläge und passen Sie Farben, Materialien oder Räume an.
 - Teilen Sie einen Link mit der Familie, damit sie das Modell ansehen kann.
 
 *Für Profis*
@@ -278,6 +281,7 @@ Für Baufirmen, Architektinnen und Architekten, Planerinnen und Planer sowie Des
 - Zeigen Sie Alternativen nebeneinander, etwa Fassadenfarben und Materialien.
 - Gehen Sie mit Ihren Kunden durch die Räume und um das Haus.
 - Passen Sie den Entwurf im Gespräch an und behalten Sie jede Version.
+- Entwickeln Sie mit KI verschiedene Varianten, probieren Sie Vorschläge aus und ändern Sie das Modell direkt.
 - Teilen Sie einen Link mit Ihren Kunden, damit sie Ihre Arbeit ansehen können.
 
 *So funktioniert es*

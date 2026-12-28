@@ -104,6 +104,7 @@ Whether you are building, renovating, redesigning a room or planning the garden:
 - Try furniture and layouts in the rooms, with real sizes.
 - Walk through the result and look at it at different times of day.
 - Keep versions of your ideas and go back whenever you want.
+- Brainstorm and try out ideas with AI: ask for suggestions and adjust colors, materials or rooms.
 - Share a link with family so they can look at the model.
 
 *For professionals*
@@ -116,6 +117,7 @@ For construction companies, architects, planners and designers who want customer
 - Show alternatives side by side, such as facade colors and materials.
 - Walk customers through the rooms and the outside.
 - Adjust the design while you talk, and keep each version.
+- Brainstorm options with AI, try out suggestions and alter the model on the spot.
 - Share a link with customers so they can view your work.
 
 *How it works*
