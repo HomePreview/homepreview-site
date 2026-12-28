@@ -1,63 +1,63 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/"/>
+    <loc>https://home-preview.org/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/de/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/"/>
+    <loc>https://home-preview.org/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/press.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/press.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/presse.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/press.html"/>
+    <loc>https://home-preview.org/press.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/presse.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/press.html"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/de/presse.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/press.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/presse.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/press.html"/>
+    <loc>https://home-preview.org/de/presse.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/press.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/presse.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/press.html"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/imprint.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/imprint.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/impressum.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/imprint.html"/>
+    <loc>https://home-preview.org/imprint.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/imprint.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/imprint.html"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/de/impressum.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/imprint.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/impressum.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/imprint.html"/>
+    <loc>https://home-preview.org/de/impressum.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/imprint.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/impressum.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/imprint.html"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/terms.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/nutzungsbedingungen.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/terms.html"/>
+    <loc>https://home-preview.org/terms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/nutzungsbedingungen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/terms.html"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/de/nutzungsbedingungen.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/terms.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/nutzungsbedingungen.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/terms.html"/>
+    <loc>https://home-preview.org/de/nutzungsbedingungen.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/nutzungsbedingungen.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/terms.html"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/privacy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/datenschutz.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/privacy.html"/>
+    <loc>https://home-preview.org/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/privacy.html"/>
   </url>
   <url>
-    <loc>https://homepreview.github.io/homepreview-site/de/datenschutz.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://homepreview.github.io/homepreview-site/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://homepreview.github.io/homepreview-site/de/datenschutz.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://homepreview.github.io/homepreview-site/privacy.html"/>
+    <loc>https://home-preview.org/de/datenschutz.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://home-preview.org/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://home-preview.org/de/datenschutz.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://home-preview.org/privacy.html"/>
   </url>
 </urlset>

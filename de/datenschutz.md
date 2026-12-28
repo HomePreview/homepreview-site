@@ -1,4 +1,4 @@
-<!-- Markdown version of https://homepreview.github.io/homepreview-site/de/datenschutz.html -->
+<!-- Markdown version of https://home-preview.org/de/datenschutz.html -->
 
 # Datenschutzerklärung
 
@@ -42,4 +42,4 @@ Nach der DSGVO haben Sie das Recht auf Auskunft, Berichtigung oder Löschung der
 
 ---
 
-HTML-Fassung: [https://homepreview.github.io/homepreview-site/de/datenschutz.html](https://homepreview.github.io/homepreview-site/de/datenschutz.html) · English: [https://homepreview.github.io/homepreview-site/privacy.md](https://homepreview.github.io/homepreview-site/privacy.md) · [llms.txt](https://homepreview.github.io/homepreview-site/llms.txt) · [Sitemap](https://homepreview.github.io/homepreview-site/sitemap.xml)
+HTML-Fassung: [https://home-preview.org/de/datenschutz.html](https://home-preview.org/de/datenschutz.html) · English: [https://home-preview.org/privacy.md](https://home-preview.org/privacy.md) · [llms.txt](https://home-preview.org/llms.txt) · [Sitemap](https://home-preview.org/sitemap.xml)

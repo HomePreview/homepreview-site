@@ -1,4 +1,4 @@
-<!-- Markdown version of https://homepreview.github.io/homepreview-site/privacy.html -->
+<!-- Markdown version of https://home-preview.org/privacy.html -->
 
 # Privacy notice
 
@@ -42,4 +42,4 @@ Under the GDPR you have the right to access, correct or delete personal data abo
 
 ---
 
-HTML version: [https://homepreview.github.io/homepreview-site/privacy.html](https://homepreview.github.io/homepreview-site/privacy.html) · Deutsch: [https://homepreview.github.io/homepreview-site/de/datenschutz.md](https://homepreview.github.io/homepreview-site/de/datenschutz.md) · [llms.txt](https://homepreview.github.io/homepreview-site/llms.txt) · [Sitemap](https://homepreview.github.io/homepreview-site/sitemap.xml)
+HTML version: [https://home-preview.org/privacy.html](https://home-preview.org/privacy.html) · Deutsch: [https://home-preview.org/de/datenschutz.md](https://home-preview.org/de/datenschutz.md) · [llms.txt](https://home-preview.org/llms.txt) · [Sitemap](https://home-preview.org/sitemap.xml)

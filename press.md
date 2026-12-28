@@ -1,4 +1,4 @@
-<!-- Markdown version of https://homepreview.github.io/homepreview-site/press.html -->
+<!-- Markdown version of https://home-preview.org/press.html -->
 
 *Press*
 
@@ -22,7 +22,7 @@ HomePreview shows a house and its garden as an exact, realistic 3D model that yo
 
 - **Purpose:** a detailed, editable preview of what a home might look like, not plans to build from
 
-- **Website:** [https://homepreview.github.io/homepreview-site/](https://homepreview.github.io/homepreview-site/)
+- **Website:** [https://home-preview.org/](https://home-preview.org/)
 
 - **Press contact:** Simon Kapl, [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
 
@@ -88,4 +88,4 @@ Preview renders of sample houses, including design proposals for the interface, 
 
 ---
 
-HTML version: [https://homepreview.github.io/homepreview-site/press.html](https://homepreview.github.io/homepreview-site/press.html) · Deutsch: [https://homepreview.github.io/homepreview-site/de/presse.md](https://homepreview.github.io/homepreview-site/de/presse.md) · [llms.txt](https://homepreview.github.io/homepreview-site/llms.txt) · [Sitemap](https://homepreview.github.io/homepreview-site/sitemap.xml)
+HTML version: [https://home-preview.org/press.html](https://home-preview.org/press.html) · Deutsch: [https://home-preview.org/de/presse.md](https://home-preview.org/de/presse.md) · [llms.txt](https://home-preview.org/llms.txt) · [Sitemap](https://home-preview.org/sitemap.xml)

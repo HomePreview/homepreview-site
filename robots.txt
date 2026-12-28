@@ -21,4 +21,4 @@ User-agent: DuckAssistBot
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://homepreview.github.io/homepreview-site/sitemap.xml
+Sitemap: https://home-preview.org/sitemap.xml

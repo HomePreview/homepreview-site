@@ -1,4 +1,4 @@
-<!-- Markdown version of https://homepreview.github.io/homepreview-site/imprint.html -->
+<!-- Markdown version of https://home-preview.org/imprint.html -->
 
 # Imprint
 
@@ -17,4 +17,4 @@ This website links to external sites. We have no influence on their content and 
 
 ---
 
-HTML version: [https://homepreview.github.io/homepreview-site/imprint.html](https://homepreview.github.io/homepreview-site/imprint.html) · Deutsch: [https://homepreview.github.io/homepreview-site/de/impressum.md](https://homepreview.github.io/homepreview-site/de/impressum.md) · [llms.txt](https://homepreview.github.io/homepreview-site/llms.txt) · [Sitemap](https://homepreview.github.io/homepreview-site/sitemap.xml)
+HTML version: [https://home-preview.org/imprint.html](https://home-preview.org/imprint.html) · Deutsch: [https://home-preview.org/de/impressum.md](https://home-preview.org/de/impressum.md) · [llms.txt](https://home-preview.org/llms.txt) · [Sitemap](https://home-preview.org/sitemap.xml)

@@ -1,4 +1,4 @@
-<!-- Markdown version of https://homepreview.github.io/homepreview-site/terms.html -->
+<!-- Markdown version of https://home-preview.org/terms.html -->
 
 # Terms and conditions
 
@@ -61,4 +61,4 @@ We may update these terms. The current version always lives at this address, wit
 
 ---
 
-HTML version: [https://homepreview.github.io/homepreview-site/terms.html](https://homepreview.github.io/homepreview-site/terms.html) · Deutsch: [https://homepreview.github.io/homepreview-site/de/nutzungsbedingungen.md](https://homepreview.github.io/homepreview-site/de/nutzungsbedingungen.md) · [llms.txt](https://homepreview.github.io/homepreview-site/llms.txt) · [Sitemap](https://homepreview.github.io/homepreview-site/sitemap.xml)
+HTML version: [https://home-preview.org/terms.html](https://home-preview.org/terms.html) · Deutsch: [https://home-preview.org/de/nutzungsbedingungen.md](https://home-preview.org/de/nutzungsbedingungen.md) · [llms.txt](https://home-preview.org/llms.txt) · [Sitemap](https://home-preview.org/sitemap.xml)

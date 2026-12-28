@@ -1,4 +1,4 @@
-<!-- Markdown version of https://homepreview.github.io/homepreview-site/de/impressum.html -->
+<!-- Markdown version of https://home-preview.org/de/impressum.html -->
 
 # Impressum
 
@@ -17,4 +17,4 @@ Diese Website verlinkt auf externe Seiten. Auf deren Inhalte haben wir keinen Ei
 
 ---
 
-HTML-Fassung: [https://homepreview.github.io/homepreview-site/de/impressum.html](https://homepreview.github.io/homepreview-site/de/impressum.html) · English: [https://homepreview.github.io/homepreview-site/imprint.md](https://homepreview.github.io/homepreview-site/imprint.md) · [llms.txt](https://homepreview.github.io/homepreview-site/llms.txt) · [Sitemap](https://homepreview.github.io/homepreview-site/sitemap.xml)
+HTML-Fassung: [https://home-preview.org/de/impressum.html](https://home-preview.org/de/impressum.html) · English: [https://home-preview.org/imprint.md](https://home-preview.org/imprint.md) · [llms.txt](https://home-preview.org/llms.txt) · [Sitemap](https://home-preview.org/sitemap.xml)

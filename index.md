@@ -1,4 +1,4 @@
-<!-- Markdown version of https://homepreview.github.io/homepreview-site/ -->
+<!-- Markdown version of https://home-preview.org/ -->
 
 *Home modeling in 3D*
 
@@ -144,4 +144,4 @@ HomePreview is in development. Ask for early access if you want to plan your own
 
 ---
 
-HTML version: [https://homepreview.github.io/homepreview-site/](https://homepreview.github.io/homepreview-site/) · Deutsch: [https://homepreview.github.io/homepreview-site/de/index.md](https://homepreview.github.io/homepreview-site/de/index.md) · [llms.txt](https://homepreview.github.io/homepreview-site/llms.txt) · [Sitemap](https://homepreview.github.io/homepreview-site/sitemap.xml)
+HTML version: [https://home-preview.org/](https://home-preview.org/) · Deutsch: [https://home-preview.org/de/index.md](https://home-preview.org/de/index.md) · [llms.txt](https://home-preview.org/llms.txt) · [Sitemap](https://home-preview.org/sitemap.xml)
