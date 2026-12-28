@@ -66,9 +66,15 @@ Diese Funktionen sind geplant und noch nicht verfügbar.
 
 Für die Website geplant: Sie verbinden Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles wird auch von Hand funktionieren, ohne Claude.
 
-*Illustratives Beispiel eines modernen Einfamilienhauses mit warmem Holz, hellem Putz, großen Fenstern, einer Holzterrasse und einem gestalteten Garten, im Hintergrund Hügel.*
+Beispiel
 
-*Illustratives Beispiel eines modernen Einfamilienhauses, kein von HomePreview erstelltes Rendering.*
+Sie, in der Claude-App
+
+„Streich die Wände im Wohnzimmer hellgrün.“
+
+In HomePreview
+
+Die Wände im Wohnzimmer werden in der 3D-Ansicht hellgrün.
 
 ### Mit Ihren Plänen beginnen Geplant
 
@@ -128,9 +134,9 @@ HomePreview gibt Ihnen eine genaue Vorstellung davon, wie ein Zuhause aussehen k
 
 *Wer es macht*
 
-## Gemacht von zwei Menschen.
+## Entstanden aus unserem eigenen Hausprojekt.
 
-HomePreview wird von zwei Menschen gemacht. Am Anfang stand der Bau eines eigenen Hauses und der Wunsch, Entscheidungen zu sehen, bevor man sie trifft: eine Fassadenfarbe, ein Fenster, das Licht in einem Raum. Genau dafür ist HomePreview da.
+HomePreview wird von zwei Menschen gemacht. Es begann beim Bau eines Hauses, als wir sehen wollten, wie eine Fassadenfarbe, ein Fenster oder das Licht in einem Raum aussehen würde, bevor wir uns entscheiden.
 
 ## Werfen Sie einen ersten Blick auf Ihr Zuhause.
 

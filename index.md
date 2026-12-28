@@ -66,9 +66,15 @@ These features are planned and not available yet.
 
 Planned for the website: you connect your own Claude account to HomePreview as a connector and describe changes in the Claude app, for example “paint the living room walls light green”. The changes then show up in the 3D view. Everything will also work by hand, without Claude.
 
-*Illustrative example of a modern family house with warm wood, light plaster, large windows, a wooden terrace and a landscaped garden, with hills in the background.*
+Example
 
-*Illustrative example of a modern family home, not a render made by HomePreview.*
+You, in the Claude app
+
+“Paint the living room walls light green.”
+
+In HomePreview
+
+The living room walls turn light green in the 3D view.
 
 ### Start from your plans Planned
 
@@ -128,9 +134,9 @@ HomePreview gives you a detailed idea of what a home could look like. It does no
 
 *Who makes it*
 
-## Made by two people.
+## Built from our own house project.
 
-HomePreview is made by two people. It started from building a house of their own and wanting to see choices before making them: a facade color, a window, the light in a room. That is what HomePreview is for.
+HomePreview is made by two people. It started while building a house, when we wanted to see how a facade color, a window or the light in a room would look before deciding.
 
 ## Take a first look at your home.
 

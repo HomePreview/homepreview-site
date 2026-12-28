@@ -171,8 +171,9 @@
             </div>
           </article>
           <article class="big-feature">
-            <figure class="big-media split">
-              <img src="../assets/img/feature-check-light.jpg" width="1800" height="475" alt="Vorschau eines Beispielhauses von der Gartenseite zu zwei Tageszeiten: links Morgenlicht, rechts Abend." loading="lazy">
+            <figure class="big-media light-pair" role="img" aria-label="Vorschau eines Beispielhauses von der Gartenseite zu zwei Tageszeiten: links Morgenlicht, rechts Abend.">
+              <div class="light-half"><img src="../assets/img/feature-light-morning.jpg" width="1100" height="582" alt="" loading="lazy"><span class="light-label">Morgen</span></div>
+              <div class="light-half"><img src="../assets/img/feature-light-evening.jpg" width="1100" height="582" alt="" loading="lazy"><span class="light-label">Abend</span></div>
             </figure>
             <div class="big-copy">
               <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg></div>
@@ -216,14 +217,24 @@
 
         <div class="coming-grid">
           <article class="claude-card">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><path d="M8 8h8M8 11h5"/></svg></div>
-            <h3>Ihr Haus im Chat mit Claude ändern <span class="badge">Geplant</span></h3>
-            <p>Für die Website geplant: Sie verbinden Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles wird auch von Hand funktionieren, ohne Claude.</p>
+            <div class="claude-copy">
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><path d="M8 8h8M8 11h5"/></svg></div>
+              <h3>Ihr Haus im Chat mit Claude ändern <span class="badge">Geplant</span></h3>
+              <p>Für die Website geplant: Sie verbinden Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles wird auch von Hand funktionieren, ohne Claude.</p>
+            </div>
+            <div class="chat-example">
+              <p class="chat-example-label">Beispiel</p>
+              <div class="chat-step">
+                <p class="chat-who">Sie, in der Claude-App</p>
+                <p class="chat-bubble">„Streich die Wände im Wohnzimmer hellgrün.“</p>
+              </div>
+              <div class="chat-arrow" aria-hidden="true"></div>
+              <div class="chat-step">
+                <p class="chat-who">In HomePreview</p>
+                <p class="chat-result">Die Wände im Wohnzimmer werden in der 3D-Ansicht hellgrün.</p>
+              </div>
+            </div>
           </article>
-          <figure class="illus">
-            <img src="../assets/img/sample-house-render.jpg" width="1280" height="720" alt="Illustratives Beispiel eines modernen Einfamilienhauses mit warmem Holz, hellem Putz, großen Fenstern, einer Holzterrasse und einem gestalteten Garten, im Hintergrund Hügel." loading="lazy">
-            <figcaption>Illustratives Beispiel eines modernen Einfamilienhauses, kein von HomePreview erstelltes Rendering.</figcaption>
-          </figure>
         </div>
 
         <ul class="coming-list">
@@ -313,11 +324,9 @@
     <section class="section trust" id="about" aria-labelledby="about-title">
       <div class="wrap">
         <div class="trust-box">
-          <span class="corner tl" aria-hidden="true"></span>
-          <span class="corner br" aria-hidden="true"></span>
           <p class="eyebrow">Wer es macht</p>
-          <h2 id="about-title">Gemacht von zwei Menschen.</h2>
-          <p>HomePreview wird von zwei Menschen gemacht. Am Anfang stand der Bau eines eigenen Hauses und der Wunsch, Entscheidungen zu sehen, bevor man sie trifft: eine Fassadenfarbe, ein Fenster, das Licht in einem Raum. Genau dafür ist HomePreview da.</p>
+          <h2 id="about-title">Entstanden aus unserem eigenen Hausprojekt.</h2>
+          <p>HomePreview wird von zwei Menschen gemacht. Es begann beim Bau eines Hauses, als wir sehen wollten, wie eine Fassadenfarbe, ein Fenster oder das Licht in einem Raum aussehen würde, bevor wir uns entscheiden.</p>
         </div>
       </div>
     </section>
