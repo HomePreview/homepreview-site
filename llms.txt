@@ -1,0 +1,35 @@
+# HomePreview
+
+> HomePreview shows your house and garden as a detailed, realistic 3D model that you can explore and change in the browser. For your own ideas and for showing ideas to customers.
+
+HomePreview is a web app in development that shows a home as a detailed, realistic 3D model: the house, the facade, the garden and the interior. People use it to try out ideas for their own home, and construction companies, architects, planners and designers use it to show ideas to their customers. It gives a detailed idea of what a home could look like; it does not replace plans for construction.
+
+HomePreview has no public API, SDK, command-line tool or MCP server. The files below describe this website.
+
+## Pages
+
+- [Home](https://homepreview.github.io/homepreview-site/): HomePreview shows your house and garden as a detailed, realistic 3D model that you can explore and change in the browser. For your own ideas and for showing ideas to customers.
+- [Startseite (Deutsch)](https://homepreview.github.io/homepreview-site/de/): HomePreview zeigt Ihr Haus und Ihren Garten als genaues, realistisches 3D-Modell, das Sie im Browser erkunden und ändern können. Für eigene Ideen und um Kunden Ideen zu zeigen.
+- [Press](https://homepreview.github.io/homepreview-site/press.html): Press kit for HomePreview: logos, icons, brand guidelines, graphics and the fact sheet in English and German.
+- [Presse (Deutsch)](https://homepreview.github.io/homepreview-site/de/presse.html): Pressemappe für HomePreview: Logos, Icons, Markenrichtlinien, Grafiken und das Factsheet auf Deutsch und Englisch.
+
+## Markdown versions
+
+- [Home (Markdown)](https://homepreview.github.io/homepreview-site/index.md)
+- [Startseite (Markdown, Deutsch)](https://homepreview.github.io/homepreview-site/de/index.md)
+- [Press (Markdown)](https://homepreview.github.io/homepreview-site/press.md)
+- [Presse (Markdown, Deutsch)](https://homepreview.github.io/homepreview-site/de/presse.md)
+
+## Legal
+
+- [Imprint](https://homepreview.github.io/homepreview-site/imprint.html), [Impressum](https://homepreview.github.io/homepreview-site/de/impressum.html)
+- [Terms](https://homepreview.github.io/homepreview-site/terms.html), [Nutzungsbedingungen](https://homepreview.github.io/homepreview-site/de/nutzungsbedingungen.html)
+- [Privacy](https://homepreview.github.io/homepreview-site/privacy.html), [Datenschutz](https://homepreview.github.io/homepreview-site/de/datenschutz.html)
+
+## Optional
+
+- [Full text of all pages (llms-full.txt)](https://homepreview.github.io/homepreview-site/llms-full.txt)
+- [Sitemap](https://homepreview.github.io/homepreview-site/sitemap.xml)
+- [Press kit (ZIP)](https://homepreview.github.io/homepreview-site/press/homepreview-press-kit.zip): logos, icons, brand guidelines, graphics and the fact sheet
+- [HomePreview on GitHub](https://github.com/HomePreview): the organization that publishes this website
+- Contact: [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
