@@ -22,6 +22,8 @@ HomePreview shows a house and its garden as an exact, realistic 3D model that yo
 
 - **Website:** [https://home-preview.org/](https://home-preview.org/)
 
+- **App:** [https://app.home-preview.org/](https://app.home-preview.org/)
+
 - **Press contact:** Simon Kapl, [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
 
 ## Logo

@@ -22,6 +22,8 @@ HomePreview zeigt ein Haus und seinen Garten als genaues, realistisches 3D-Model
 
 - **Website:** [https://home-preview.org/](https://home-preview.org/de/)
 
+- **App:** [https://app.home-preview.org/](https://app.home-preview.org/)
+
 - **Pressekontakt:** Simon Kapl, [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
 
 ## Logo

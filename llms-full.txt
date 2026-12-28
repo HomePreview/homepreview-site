@@ -148,7 +148,7 @@ HomePreview is made by two people. It started while building a house, when we wa
 
 ### Take a first look at your home.
 
-Contact us if you want to plan your own home with HomePreview, or if you would like to show your ideas to customers.
+Open HomePreview in your browser and see your home as a detailed 3D model, whether you are planning your own home or showing your ideas to customers. Questions? We are happy to hear from you.
 
 ---
 
@@ -294,7 +294,7 @@ HomePreview wird von zwei Menschen gemacht. Es begann beim Bau eines Hauses, als
 
 ### Werfen Sie einen ersten Blick auf Ihr Zuhause.
 
-Nehmen Sie Kontakt auf, wenn Sie mit HomePreview Ihr eigenes Zuhause planen möchten oder wenn Sie Ihren Kunden Ihre Ideen zeigen möchten.
+Öffnen Sie HomePreview im Browser und sehen Sie Ihr Zuhause als genaues 3D-Modell, ob Sie Ihr eigenes Zuhause planen oder Ihren Kunden Ihre Ideen zeigen möchten. Fragen? Wir freuen uns auf Ihre Nachricht.
 
 ---
 
@@ -323,6 +323,8 @@ HomePreview shows a house and its garden as an exact, realistic 3D model that yo
 - **Purpose:** a detailed, editable preview of what a home might look like, not plans to build from
 
 - **Website:** [https://home-preview.org/](https://home-preview.org/)
+
+- **App:** [https://app.home-preview.org/](https://app.home-preview.org/)
 
 - **Press contact:** Simon Kapl, [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
 
@@ -411,6 +413,8 @@ HomePreview zeigt ein Haus und seinen Garten als genaues, realistisches 3D-Model
 - **Zweck:** eine genaue, bearbeitbare Vorschau, wie ein Zuhause aussehen könnte, keine Baupläne
 
 - **Website:** [https://home-preview.org/](https://home-preview.org/de/)
+
+- **App:** [https://app.home-preview.org/](https://app.home-preview.org/)
 
 - **Pressekontakt:** Simon Kapl, [philjay.librarysup@gmail.com](mailto:philjay.librarysup@gmail.com)
 

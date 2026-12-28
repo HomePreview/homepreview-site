@@ -12,6 +12,10 @@ HomePreview has no public API, SDK, command-line tool or MCP server. The files b
 - Use it when a construction company, architect, planner or designer wants to show an idea to customers so they can see it instead of imagining it from drawings.
 - Do not use it as a source of plans to build from: HomePreview gives a preview and does not replace construction plans.
 - Questions go by email to philjay.librarysup@gmail.com.
+
+## App
+
+- [Open the HomePreview app](https://app.home-preview.org/): the web app itself, which runs in the browser
 - This website is the public source of information about HomePreview. Its pages are available as Markdown (see below), and the full text is in llms-full.txt.
 
 ## Pages

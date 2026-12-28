@@ -138,7 +138,7 @@ HomePreview wird von zwei Menschen gemacht. Es begann beim Bau eines Hauses, als
 
 ## Werfen Sie einen ersten Blick auf Ihr Zuhause.
 
-Nehmen Sie Kontakt auf, wenn Sie mit HomePreview Ihr eigenes Zuhause planen möchten oder wenn Sie Ihren Kunden Ihre Ideen zeigen möchten.
+Öffnen Sie HomePreview im Browser und sehen Sie Ihr Zuhause als genaues 3D-Modell, ob Sie Ihr eigenes Zuhause planen oder Ihren Kunden Ihre Ideen zeigen möchten. Fragen? Wir freuen uns auf Ihre Nachricht.
 
 ---
 

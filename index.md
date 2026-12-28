@@ -138,7 +138,7 @@ HomePreview is made by two people. It started while building a house, when we wa
 
 ## Take a first look at your home.
 
-Contact us if you want to plan your own home with HomePreview, or if you would like to show your ideas to customers.
+Open HomePreview in your browser and see your home as a detailed 3D model, whether you are planning your own home or showing your ideas to customers. Questions? We are happy to hear from you.
 
 ---
 
