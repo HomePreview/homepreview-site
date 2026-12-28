@@ -131,8 +131,11 @@
         <div class="hero-visual">
           <figure class="shot">
             <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>HomePreview · Beispielhaus</span></div>
-            <img src="../assets/img/sample-house-interface.jpg" width="1200" height="750" alt="Vorschau-Rendering eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse; die Fassade ist ausgewählt, ihre Farben erscheinen in einem kleinen Fenster." fetchpriority="high">
-            <figcaption class="shot-caption">Vorschau-Rendering eines Beispielhauses, Zwischenstand.</figcaption>
+            <video class="hero-video" width="1200" height="750" autoplay muted loop playsinline preload="metadata" poster="../assets/img/facade-colors-poster.jpg" aria-label="Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.">
+              <source src="../assets/video/facade-colors.mp4" type="video/mp4">
+            </video>
+            <img class="hero-poster" src="../assets/img/facade-colors-poster.jpg" width="1200" height="750" alt="Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.">
+            <figcaption class="shot-caption">Vorschau eines Beispielhauses, Zwischenstand: Die Fassade wechselt die Farbe.</figcaption>
           </figure>
         </div>
       </div>
@@ -146,58 +149,100 @@
           <p>Gestalten Sie das Haus, den Garten und die Räume und betrachten Sie das Ergebnis von allen Seiten.</p>
         </div>
 
-        <div class="feature-grid">
-          <article class="feature wide is-planned">
-            <div class="feature-copy">
-              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8.5 13h7M8.5 16.5h4.5"/></svg></div>
-              <h3>Mit Ihren Plänen beginnen <span class="badge">Geplant</span></h3>
-              <p>Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview wird daraus ein 3D-Modell vorschlagen, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.</p>
+        <div class="big-features">
+          <article class="big-feature">
+            <figure class="big-media">
+              <img src="../assets/img/feature-compare-looks.jpg" width="1400" height="673" alt="Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „As it is now“, „Sand and oak“ und „Grey and weathered“, jeweils mit der Schaltfläche „Keep this look“." loading="lazy">
+            </figure>
+            <div class="big-copy">
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/><path d="M5.5 9h3M15.5 9h3"/></svg></div>
+              <h3>Varianten vergleichen</h3>
+              <p>Speichern Sie verschiedene Varianten, etwa Fassadenfarben, Putz oder Holz, und vergleichen Sie sie nebeneinander. Behalten Sie die, die Ihnen gefällt.</p>
             </div>
-            <img src="../assets/img/sample-house-render.jpg" width="1280" height="720" alt="Illustratives Beispiel eines modernen Einfamilienhauses mit warmem Holz, hellem Putz, großen Fenstern, einer Holzterrasse und einem gestalteten Garten, im Hintergrund Hügel." loading="lazy">
           </article>
+          <article class="big-feature reverse">
+            <figure class="big-media">
+              <img src="../assets/img/feature-walk-through.jpg" width="1400" height="702" alt="Vorschau des Wohnzimmers eines Beispielhauses auf Augenhöhe: ein helles Sofa, ein Loungesessel, ein kleiner Tisch und ein Eckkamin." loading="lazy">
+            </figure>
+            <div class="big-copy">
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6.5M12 9.5l-3.5 2M12 9.5l3.5 2M12 13.5 9.5 21M12 13.5l2.5 7.5"/></svg></div>
+              <h3>Hindurchgehen</h3>
+              <p>Gehen Sie auf Augenhöhe durch die Räume und den Garten, öffnen Sie Türen und Fenster und verschieben Sie dabei Möbel.</p>
+            </div>
+          </article>
+          <article class="big-feature">
+            <figure class="big-media split">
+              <img src="../assets/img/feature-check-light.jpg" width="1800" height="475" alt="Vorschau eines Beispielhauses von der Gartenseite zu zwei Tageszeiten: links Morgenlicht, rechts Abend." loading="lazy">
+            </figure>
+            <div class="big-copy">
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg></div>
+              <h3>Das Licht prüfen</h3>
+              <p>Stellen Sie Ort, Datum und Tageszeit ein und sehen Sie, wie das Sonnenlicht auf die Fassade, in den Garten und in die Räume fällt.</p>
+            </div>
+          </article>
+        </div>
 
-          <article class="feature">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></div>
-            <h3>Das Haus gestalten</h3>
-            <p>Ändern Sie Wände, Dächer, Fenster und Türen und sehen Sie Räume, Geschosse und Treppen in ihren echten Größen.</p>
+        <div class="more-features">
+          <h3 class="more-title">Mehr Möglichkeiten</h3>
+          <ul class="more-list">
+            <li>
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></div>
+              <div><h4>Das Haus gestalten</h4><p>Ändern Sie Wände, Dächer, Fenster und Türen und sehen Sie Räume, Geschosse und Treppen in ihren echten Größen.</p></div>
+            </li>
+            <li>
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-6"/><path d="M12 15c-3.3 0-5.5-2.3-5.5-5.5C6.5 6.3 8.8 3 12 3s5.5 3.3 5.5 6.5C17.5 12.7 15.3 15 12 15z"/><path d="M3 21h18"/></svg></div>
+              <div><h4>Den Garten gestalten</h4><p>Zeichnen Sie von oben Rasen, Pflaster, Kies, Beete, Pools, Terrassen und Einfahrten sowie Zäune, Hecken, Gartenmauern und Tore.</p></div>
+            </li>
+            <li>
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18v-5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5"/><path d="M6 11V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/><path d="M3 18h18v2H3z"/></svg></div>
+              <div><h4>Die Innenräume einrichten</h4><p>Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 3D-Modellen in ihrer echten Größe.</p></div>
+            </li>
+            <li>
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg></div>
+              <div><h4>Ebenen, Versionen und Verlauf</h4><p>Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section coming" id="coming-next" aria-labelledby="coming-title">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Als Nächstes</p>
+          <h2 id="coming-title">Woran wir als Nächstes arbeiten.</h2>
+          <p>Diese Funktionen sind geplant und noch nicht verfügbar.</p>
+        </div>
+
+        <div class="coming-grid">
+          <article class="claude-card">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4A2.5 2.5 0 0 1 4 13.5z"/><path d="M8 8h8M8 11h5"/></svg></div>
+            <h3>Ihr Haus im Chat mit Claude ändern <span class="badge">Geplant</span></h3>
+            <p>Für die Website geplant: Sie verbinden Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles wird auch von Hand funktionieren, ohne Claude.</p>
           </article>
-          <article class="feature">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/><path d="M5.5 9h3M15.5 9h3"/></svg></div>
-            <h3>Varianten nebeneinander vergleichen</h3>
-            <p>Speichern Sie verschiedene Varianten, etwa Fassadenfarben, Putz oder Holz, und vergleichen Sie sie nebeneinander. Behalten Sie die, die Ihnen gefällt.</p>
-          </article>
-          <article class="feature">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-6"/><path d="M12 15c-3.3 0-5.5-2.3-5.5-5.5C6.5 6.3 8.8 3 12 3s5.5 3.3 5.5 6.5C17.5 12.7 15.3 15 12 15z"/><path d="M3 21h18"/></svg></div>
-            <h3>Den Garten gestalten</h3>
-            <p>Zeichnen Sie von oben Rasen, Pflaster, Kies, Beete, Pools, Terrassen und Einfahrten sowie Zäune, Hecken, Gartenmauern und Tore.</p>
-          </article>
-          <article class="feature is-planned">
+          <figure class="illus">
+            <img src="../assets/img/sample-house-render.jpg" width="1280" height="720" alt="Illustratives Beispiel eines modernen Einfamilienhauses mit warmem Holz, hellem Putz, großen Fenstern, einer Holzterrasse und einem gestalteten Garten, im Hintergrund Hügel." loading="lazy">
+            <figcaption>Illustratives Beispiel eines modernen Einfamilienhauses, kein von HomePreview erstelltes Rendering.</figcaption>
+          </figure>
+        </div>
+
+        <ul class="coming-list">
+          <li>
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M8.5 13h7M8.5 16.5h4.5"/></svg></div>
+            <h3>Mit Ihren Plänen beginnen <span class="badge">Geplant</span></h3>
+            <p>Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview wird daraus ein 3D-Modell vorschlagen, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.</p>
+          </li>
+          <li>
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6.5 6-2.5 6 2.5 6-2.5v13.5l-6 2.5-6-2.5-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg></div>
             <h3>Die Umgebung sehen <span class="badge">Geplant</span></h3>
             <p>Laden Sie das Gelände, die Gebäude, Straßen und Bäume rund um das Grundstück, damit das Zuhause in seiner echten Umgebung steht.</p>
-          </article>
-          <article class="feature">
+          </li>
+          <li>
             <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 18v-5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5"/><path d="M6 11V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3"/><path d="M3 18h18v2H3z"/></svg></div>
-            <h3>Die Innenräume einrichten</h3>
-            <p>Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 3D-Modellen in ihrer echten Größe. Objekte von einem Produktlink oder aus einem Foto sind geplant.</p>
-          </article>
-          <article class="feature">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6.5M12 9.5l-3.5 2M12 9.5l3.5 2M12 13.5 9.5 21M12 13.5l2.5 7.5"/></svg></div>
-            <h3>Hindurchgehen</h3>
-            <p>Gehen Sie auf Augenhöhe durch die Räume und den Garten, öffnen Sie Türen und Fenster und verschieben Sie dabei Möbel.</p>
-          </article>
-          <article class="feature">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg></div>
-            <h3>Das Licht prüfen</h3>
-            <p>Stellen Sie Ort, Datum und Tageszeit ein und sehen Sie, wie das Sonnenlicht auf die Fassade, in den Garten und in die Räume fällt.</p>
-          </article>
-          <article class="feature">
-            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg></div>
-            <h3>Ebenen, Versionen und Verlauf</h3>
-            <p>Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.</p>
-          </article>
-        </div>
-        <p class="features-note">Mit „Geplant“ markierte Funktionen sind noch nicht verfügbar.</p>
+            <h3>Objekte von einem Produktlink oder aus einem Foto <span class="badge">Geplant</span></h3>
+            <p>Fügen Sie Möbel und Objekte von einer Produktseite oder aus einem Foto hinzu.</p>
+          </li>
+        </ul>
       </div>
     </section>
 
@@ -262,6 +307,18 @@
           </li>
         </ol>
         <p class="steps-note">HomePreview gibt Ihnen eine genaue Vorstellung davon, wie ein Zuhause aussehen könnte. Es ersetzt keine Baupläne.</p>
+      </div>
+    </section>
+
+    <section class="section trust" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="trust-box">
+          <span class="corner tl" aria-hidden="true"></span>
+          <span class="corner br" aria-hidden="true"></span>
+          <p class="eyebrow">Wer es macht</p>
+          <h2 id="about-title">Gemacht von zwei Menschen.</h2>
+          <p>HomePreview wird von zwei Menschen gemacht. Am Anfang stand der Bau eines eigenen Hauses und der Wunsch, Entscheidungen zu sehen, bevor man sie trifft: eine Fassadenfarbe, ein Fenster, das Licht in einem Raum. Genau dafür ist HomePreview da.</p>
+        </div>
       </div>
     </section>
 

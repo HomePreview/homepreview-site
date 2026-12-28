@@ -10,9 +10,9 @@ HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erku
 - Für Ihre eigenen Ideen
 - Um Kunden Ideen zu zeigen
 
-*Vorschau-Rendering eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse; die Fassade ist ausgewählt, ihre Farben erscheinen in einem kleinen Fenster.*
+*Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.*
 
-*Vorschau-Rendering eines Beispielhauses, Zwischenstand.*
+*Vorschau eines Beispielhauses, Zwischenstand: Die Fassade wechselt die Farbe.*
 
 *Funktionen*
 
@@ -20,45 +20,67 @@ HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erku
 
 Gestalten Sie das Haus, den Garten und die Räume und betrachten Sie das Ergebnis von allen Seiten.
 
-### Mit Ihren Plänen beginnen Geplant
+*Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „As it is now“, „Sand and oak“ und „Grey and weathered“, jeweils mit der Schaltfläche „Keep this look“.*
 
-Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview wird daraus ein 3D-Modell vorschlagen, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
-
-*Illustratives Beispiel eines modernen Einfamilienhauses mit warmem Holz, hellem Putz, großen Fenstern, einer Holzterrasse und einem gestalteten Garten, im Hintergrund Hügel.*
-
-### Das Haus gestalten
-
-Ändern Sie Wände, Dächer, Fenster und Türen und sehen Sie Räume, Geschosse und Treppen in ihren echten Größen.
-
-### Varianten nebeneinander vergleichen
+### Varianten vergleichen
 
 Speichern Sie verschiedene Varianten, etwa Fassadenfarben, Putz oder Holz, und vergleichen Sie sie nebeneinander. Behalten Sie die, die Ihnen gefällt.
 
-### Den Garten gestalten
-
-Zeichnen Sie von oben Rasen, Pflaster, Kies, Beete, Pools, Terrassen und Einfahrten sowie Zäune, Hecken, Gartenmauern und Tore.
-
-### Die Umgebung sehen Geplant
-
-Laden Sie das Gelände, die Gebäude, Straßen und Bäume rund um das Grundstück, damit das Zuhause in seiner echten Umgebung steht.
-
-### Die Innenräume einrichten
-
-Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 3D-Modellen in ihrer echten Größe. Objekte von einem Produktlink oder aus einem Foto sind geplant.
+*Vorschau des Wohnzimmers eines Beispielhauses auf Augenhöhe: ein helles Sofa, ein Loungesessel, ein kleiner Tisch und ein Eckkamin.*
 
 ### Hindurchgehen
 
 Gehen Sie auf Augenhöhe durch die Räume und den Garten, öffnen Sie Türen und Fenster und verschieben Sie dabei Möbel.
 
+*Vorschau eines Beispielhauses von der Gartenseite zu zwei Tageszeiten: links Morgenlicht, rechts Abend.*
+
 ### Das Licht prüfen
 
 Stellen Sie Ort, Datum und Tageszeit ein und sehen Sie, wie das Sonnenlicht auf die Fassade, in den Garten und in die Räume fällt.
 
-### Ebenen, Versionen und Verlauf
+### Mehr Möglichkeiten
+
+- Das Haus gestalten
+
+Ändern Sie Wände, Dächer, Fenster und Türen und sehen Sie Räume, Geschosse und Treppen in ihren echten Größen.
+
+- Den Garten gestalten
+
+Zeichnen Sie von oben Rasen, Pflaster, Kies, Beete, Pools, Terrassen und Einfahrten sowie Zäune, Hecken, Gartenmauern und Tore.
+
+- Die Innenräume einrichten
+
+Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 3D-Modellen in ihrer echten Größe.
+
+- Ebenen, Versionen und Verlauf
 
 Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.
 
-Mit „Geplant“ markierte Funktionen sind noch nicht verfügbar.
+*Als Nächstes*
+
+## Woran wir als Nächstes arbeiten.
+
+Diese Funktionen sind geplant und noch nicht verfügbar.
+
+### Ihr Haus im Chat mit Claude ändern Geplant
+
+Für die Website geplant: Sie verbinden Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles wird auch von Hand funktionieren, ohne Claude.
+
+*Illustratives Beispiel eines modernen Einfamilienhauses mit warmem Holz, hellem Putz, großen Fenstern, einer Holzterrasse und einem gestalteten Garten, im Hintergrund Hügel.*
+
+*Illustratives Beispiel eines modernen Einfamilienhauses, kein von HomePreview erstelltes Rendering.*
+
+### Mit Ihren Plänen beginnen Geplant
+
+Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview wird daraus ein 3D-Modell vorschlagen, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
+
+### Die Umgebung sehen Geplant
+
+Laden Sie das Gelände, die Gebäude, Straßen und Bäume rund um das Grundstück, damit das Zuhause in seiner echten Umgebung steht.
+
+### Objekte von einem Produktlink oder aus einem Foto Geplant
+
+Fügen Sie Möbel und Objekte von einer Produktseite oder aus einem Foto hinzu.
 
 *Für wen es ist*
 
@@ -103,6 +125,12 @@ Beginnen Sie mit einem leeren Grundstück und bauen Sie das Haus auf. Der Start 
 Gehen Sie durch das Zuhause, prüfen Sie das Licht zu verschiedenen Tageszeiten, vergleichen Sie Varianten nebeneinander und behalten Sie die Version, die Ihnen gefällt.
 
 HomePreview gibt Ihnen eine genaue Vorstellung davon, wie ein Zuhause aussehen könnte. Es ersetzt keine Baupläne.
+
+*Wer es macht*
+
+## Gemacht von zwei Menschen.
+
+HomePreview wird von zwei Menschen gemacht. Am Anfang stand der Bau eines eigenen Hauses und der Wunsch, Entscheidungen zu sehen, bevor man sie trifft: eine Fassadenfarbe, ein Fenster, das Licht in einem Raum. Genau dafür ist HomePreview da.
 
 ## Werfen Sie einen ersten Blick auf Ihr Zuhause.
 

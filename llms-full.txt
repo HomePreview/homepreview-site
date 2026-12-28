@@ -20,9 +20,9 @@ HomePreview shows your home as a detailed, realistic 3D model that you can explo
 - For your own ideas
 - For showing ideas to customers
 
-*Preview render of a sample house in the HomePreview 3D view: a modern house with a dark roof, wood cladding and a terrace, with the facade selected and its colors shown in a small panel.*
+*Preview of a sample house in the HomePreview 3D view: a modern house with a dark roof, wood cladding and a terrace. The facade changes from warm white to sage green, terracotta and sand, and back to warm white.*
 
-*Preview render of a sample house, work in progress.*
+*Preview of a sample house, work in progress: the facade changes color.*
 
 *What it does*
 
@@ -30,45 +30,67 @@ HomePreview shows your home as a detailed, realistic 3D model that you can explo
 
 Shape the house, the garden and the rooms, and look at the result from every side.
 
-#### Start from your plans Planned
+*Preview of the compare view: a sample house shown in three looks side by side, “As it is now”, “Sand and oak” and “Grey and weathered”, each with a “Keep this look” button.*
 
-Bring in a floor plan as a PDF, DWG or DXF file. HomePreview will propose a 3D model from it, and you review the proposal before it is applied. When a new version of the plan arrives, you check the differences one by one.
+#### Compare looks
 
-*Illustrative example of a modern family house with warm wood, light plaster, large windows, a wooden terrace and a landscaped garden, with hills in the background.*
+Save different looks, such as facade colors, plaster or wood, and compare them side by side. Keep the one you like.
 
-#### Shape the house
-
-Change walls, roofs, windows and doors, and see rooms, floors and stairs in their real sizes.
-
-#### Compare looks side by side
-
-Save different looks, such as facade colors, plaster or wood, and compare them next to each other. Keep the one you like.
-
-#### Design the garden
-
-Draw lawns, paving, gravel, beds, pools, decks and driveways, plus fences, hedges, garden walls and gates, from above.
-
-#### See the surroundings Planned
-
-Load the land, buildings, roads and trees around the plot, so the home sits in its real setting.
-
-#### Furnish the interior
-
-Place furniture from the library, from simple shapes or from your own 3D models, at their real size. Objects from a product link or a photo are planned.
+*Preview of the living room of a sample house at eye level: a light sofa, a lounge chair, a small table and a corner fireplace.*
 
 #### Walk through it
 
 Walk through the rooms and the garden at eye level, open doors and windows, and move furniture as you go.
 
+*Preview of a sample house from the garden side at two times of day: morning light on the left and evening on the right.*
+
 #### Check the light
 
 Set the place, date and time of day and see how sunlight falls on the facade, in the garden and into the rooms.
 
-#### Layers, versions and history
+#### More you can do
+
+- Shape the house
+
+Change walls, roofs, windows and doors, and see rooms, floors and stairs in their real sizes.
+
+- Design the garden
+
+Draw lawns, paving, gravel, beds, pools, decks and driveways, plus fences, hedges, garden walls and gates, from above.
+
+- Furnish the interior
+
+Place furniture from the library, from simple shapes or from your own 3D models, at their real size.
+
+- Layers, versions and history
 
 Hide the roof or a floor, lock parts you don't want to change, keep named versions and go back to an earlier one at any time.
 
-Features marked “Planned” are not available yet.
+*Coming next*
+
+### What we are working on next.
+
+These features are planned and not available yet.
+
+#### Change your house by chatting with Claude Planned
+
+Planned for the website: you connect your own Claude account to HomePreview as a connector and describe changes in the Claude app, for example “paint the living room walls light green”. The changes then show up in the 3D view. Everything will also work by hand, without Claude.
+
+*Illustrative example of a modern family house with warm wood, light plaster, large windows, a wooden terrace and a landscaped garden, with hills in the background.*
+
+*Illustrative example of a modern family home, not a render made by HomePreview.*
+
+#### Start from your plans Planned
+
+Bring in a floor plan as a PDF, DWG or DXF file. HomePreview will propose a 3D model from it, and you review the proposal before it is applied. When a new version of the plan arrives, you check the differences one by one.
+
+#### See the surroundings Planned
+
+Load the land, buildings, roads and trees around the plot, so the home sits in its real setting.
+
+#### Objects from a product link or a photo Planned
+
+Add furniture and objects from a product page or a photo.
 
 *Who it is for*
 
@@ -114,6 +136,12 @@ Walk through the home, check the light at different times of day, compare looks 
 
 HomePreview gives you a detailed idea of what a home could look like. It does not replace plans for construction.
 
+*Who makes it*
+
+### Made by two people.
+
+HomePreview is made by two people. It started from building a house of their own and wanting to see choices before making them: a facade color, a window, the light in a room. That is what HomePreview is for.
+
 ### Take a first look at your home.
 
 HomePreview is in development. Ask for early access if you want to plan your own home with it, or get in touch if you would like to show your ideas to customers.
@@ -134,9 +162,9 @@ HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erku
 - Für Ihre eigenen Ideen
 - Um Kunden Ideen zu zeigen
 
-*Vorschau-Rendering eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse; die Fassade ist ausgewählt, ihre Farben erscheinen in einem kleinen Fenster.*
+*Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.*
 
-*Vorschau-Rendering eines Beispielhauses, Zwischenstand.*
+*Vorschau eines Beispielhauses, Zwischenstand: Die Fassade wechselt die Farbe.*
 
 *Funktionen*
 
@@ -144,45 +172,67 @@ HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erku
 
 Gestalten Sie das Haus, den Garten und die Räume und betrachten Sie das Ergebnis von allen Seiten.
 
-#### Mit Ihren Plänen beginnen Geplant
+*Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „As it is now“, „Sand and oak“ und „Grey and weathered“, jeweils mit der Schaltfläche „Keep this look“.*
 
-Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview wird daraus ein 3D-Modell vorschlagen, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
-
-*Illustratives Beispiel eines modernen Einfamilienhauses mit warmem Holz, hellem Putz, großen Fenstern, einer Holzterrasse und einem gestalteten Garten, im Hintergrund Hügel.*
-
-#### Das Haus gestalten
-
-Ändern Sie Wände, Dächer, Fenster und Türen und sehen Sie Räume, Geschosse und Treppen in ihren echten Größen.
-
-#### Varianten nebeneinander vergleichen
+#### Varianten vergleichen
 
 Speichern Sie verschiedene Varianten, etwa Fassadenfarben, Putz oder Holz, und vergleichen Sie sie nebeneinander. Behalten Sie die, die Ihnen gefällt.
 
-#### Den Garten gestalten
-
-Zeichnen Sie von oben Rasen, Pflaster, Kies, Beete, Pools, Terrassen und Einfahrten sowie Zäune, Hecken, Gartenmauern und Tore.
-
-#### Die Umgebung sehen Geplant
-
-Laden Sie das Gelände, die Gebäude, Straßen und Bäume rund um das Grundstück, damit das Zuhause in seiner echten Umgebung steht.
-
-#### Die Innenräume einrichten
-
-Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 3D-Modellen in ihrer echten Größe. Objekte von einem Produktlink oder aus einem Foto sind geplant.
+*Vorschau des Wohnzimmers eines Beispielhauses auf Augenhöhe: ein helles Sofa, ein Loungesessel, ein kleiner Tisch und ein Eckkamin.*
 
 #### Hindurchgehen
 
 Gehen Sie auf Augenhöhe durch die Räume und den Garten, öffnen Sie Türen und Fenster und verschieben Sie dabei Möbel.
 
+*Vorschau eines Beispielhauses von der Gartenseite zu zwei Tageszeiten: links Morgenlicht, rechts Abend.*
+
 #### Das Licht prüfen
 
 Stellen Sie Ort, Datum und Tageszeit ein und sehen Sie, wie das Sonnenlicht auf die Fassade, in den Garten und in die Räume fällt.
 
-#### Ebenen, Versionen und Verlauf
+#### Mehr Möglichkeiten
+
+- Das Haus gestalten
+
+Ändern Sie Wände, Dächer, Fenster und Türen und sehen Sie Räume, Geschosse und Treppen in ihren echten Größen.
+
+- Den Garten gestalten
+
+Zeichnen Sie von oben Rasen, Pflaster, Kies, Beete, Pools, Terrassen und Einfahrten sowie Zäune, Hecken, Gartenmauern und Tore.
+
+- Die Innenräume einrichten
+
+Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 3D-Modellen in ihrer echten Größe.
+
+- Ebenen, Versionen und Verlauf
 
 Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.
 
-Mit „Geplant“ markierte Funktionen sind noch nicht verfügbar.
+*Als Nächstes*
+
+### Woran wir als Nächstes arbeiten.
+
+Diese Funktionen sind geplant und noch nicht verfügbar.
+
+#### Ihr Haus im Chat mit Claude ändern Geplant
+
+Für die Website geplant: Sie verbinden Ihr eigenes Claude-Konto als Connector mit HomePreview und beschreiben Änderungen in der Claude-App, zum Beispiel „Streich die Wände im Wohnzimmer hellgrün“. Die Änderungen erscheinen dann in der 3D-Ansicht. Alles wird auch von Hand funktionieren, ohne Claude.
+
+*Illustratives Beispiel eines modernen Einfamilienhauses mit warmem Holz, hellem Putz, großen Fenstern, einer Holzterrasse und einem gestalteten Garten, im Hintergrund Hügel.*
+
+*Illustratives Beispiel eines modernen Einfamilienhauses, kein von HomePreview erstelltes Rendering.*
+
+#### Mit Ihren Plänen beginnen Geplant
+
+Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview wird daraus ein 3D-Modell vorschlagen, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
+
+#### Die Umgebung sehen Geplant
+
+Laden Sie das Gelände, die Gebäude, Straßen und Bäume rund um das Grundstück, damit das Zuhause in seiner echten Umgebung steht.
+
+#### Objekte von einem Produktlink oder aus einem Foto Geplant
+
+Fügen Sie Möbel und Objekte von einer Produktseite oder aus einem Foto hinzu.
 
 *Für wen es ist*
 
@@ -227,6 +277,12 @@ Beginnen Sie mit einem leeren Grundstück und bauen Sie das Haus auf. Der Start 
 Gehen Sie durch das Zuhause, prüfen Sie das Licht zu verschiedenen Tageszeiten, vergleichen Sie Varianten nebeneinander und behalten Sie die Version, die Ihnen gefällt.
 
 HomePreview gibt Ihnen eine genaue Vorstellung davon, wie ein Zuhause aussehen könnte. Es ersetzt keine Baupläne.
+
+*Wer es macht*
+
+### Gemacht von zwei Menschen.
+
+HomePreview wird von zwei Menschen gemacht. Am Anfang stand der Bau eines eigenen Hauses und der Wunsch, Entscheidungen zu sehen, bevor man sie trifft: eine Fassadenfarbe, ein Fenster, das Licht in einem Raum. Genau dafür ist HomePreview da.
 
 ### Werfen Sie einen ersten Blick auf Ihr Zuhause.
 
