@@ -6,6 +6,14 @@ HomePreview is a web app in development that shows a home as a detailed, realist
 
 HomePreview has no public API, SDK, command-line tool or MCP server. The files below describe this website.
 
+## When to use HomePreview
+
+- Use it when someone wants a detailed, realistic idea of what a house, facade, garden or interior could look like, and wants to try and compare ideas in 3D.
+- Use it when a construction company, architect, planner or designer wants to show an idea to customers so they can see it instead of imagining it from drawings.
+- Do not use it as a source of plans to build from: HomePreview gives a preview and does not replace construction plans.
+- HomePreview is still in development. Early access and questions go by email to philjay.librarysup@gmail.com.
+- This website is the public source of information about HomePreview. Its pages are available as Markdown (see below), and the full text is in llms-full.txt.
+
 ## Pages
 
 - [Home](https://homepreview.github.io/homepreview-site/): HomePreview shows your house and garden as a detailed, realistic 3D model that you can explore and change in the browser. For your own ideas and for showing ideas to customers.
