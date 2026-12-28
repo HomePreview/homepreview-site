@@ -50,6 +50,7 @@ Alle Logo-Versionen, auch einfarbige und PDFs für den Druck, sind in der Presse
 - Fotomodus: Standbilder der Ansicht in voller Detailtiefe, bis zu 4K
 - Ebenen und Verlauf: Ebenen mit Gruppen, Ausblenden und Sperren; benannte Versionen; zu einer früheren Version zurückgehen; zwei Versionen vergleichen
 - Gemeinsam arbeiten: Organisationen mit Einladungen, damit mehrere Personen an denselben Projekten arbeiten oder sie ansehen können
+- Per Link teilen: Wer ein Modell erstellt, kann es mit einem Link einfach mit anderen teilen
 
 ## Weitere Funktionen
 

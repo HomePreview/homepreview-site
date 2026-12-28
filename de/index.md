@@ -20,7 +20,7 @@ HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erku
 
 Gestalten Sie das Haus, den Garten und die Räume und betrachten Sie das Ergebnis von allen Seiten.
 
-*Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „As it is now“, „Sand and oak“ und „Grey and weathered“, jeweils mit der Schaltfläche „Keep this look“.*
+*Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „Aktueller Stand“, „Sand und Eiche“ und „Grau und verwittert“. Ziehen Sie die Trennlinien, um sie zu vergleichen.*
 
 ### Varianten vergleichen
 
@@ -55,6 +55,10 @@ Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 
 - Ebenen, Versionen und Verlauf
 
 Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.
+
+- Per Link teilen
+
+Wer ein Modell erstellt, kann es mit einem Link einfach mit anderen teilen.
 
 *Weitere Funktionen*
 
@@ -100,6 +104,7 @@ Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: Probiere
 - Probieren Sie Möbel und Aufteilungen in den Räumen aus, mit echten Größen.
 - Gehen Sie durch das Ergebnis und betrachten Sie es zu verschiedenen Tageszeiten.
 - Behalten Sie Versionen Ihrer Ideen und kehren Sie jederzeit zurück.
+- Teilen Sie einen Link mit der Familie, damit sie das Modell ansehen kann.
 
 *Für Profis*
 
@@ -111,6 +116,7 @@ Für Baufirmen, Architektinnen und Architekten, Planerinnen und Planer sowie Des
 - Zeigen Sie Alternativen nebeneinander, etwa Fassadenfarben und Materialien.
 - Gehen Sie mit Ihren Kunden durch die Räume und um das Haus.
 - Passen Sie den Entwurf im Gespräch an und behalten Sie jede Version.
+- Teilen Sie einen Link mit Ihren Kunden, damit sie Ihre Arbeit ansehen können.
 
 *So funktioniert es*
 

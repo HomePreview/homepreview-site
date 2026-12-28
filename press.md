@@ -50,6 +50,7 @@ All logo versions, including mono and print PDFs, are in the press kit. Please u
 - Photo mode: still pictures of the view in full detail, up to 4K
 - Layers and history: layers with groups, hide and lock; named versions; go back to an earlier version; compare two versions
 - Working together: organizations with invites, so several people can work on or look at the same projects
+- Share by link: creators can share their work with viewers by sending a link
 
 ## More features
 

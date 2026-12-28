@@ -60,3 +60,86 @@
   var onChange = function () { if (mq.matches && isOpen()) setOpen(false); };
   if (mq.addEventListener) mq.addEventListener('change', onChange);
 })();
+
+(function () {
+  var GAP = 12;
+  var boxes = document.querySelectorAll('[data-look-compare]');
+  Array.prototype.forEach.call(boxes, function (box) {
+    var handles = Array.prototype.slice.call(box.querySelectorAll('.look-handle'));
+    var labels = Array.prototype.slice.call(box.querySelectorAll('.look-label'));
+    if (handles.length !== 2) return;
+    var cuts = [33, 67];
+
+    function clamp(i, v) {
+      var min = i === 0 ? 0 : cuts[0] + GAP;
+      var max = i === 0 ? cuts[1] - GAP : 100;
+      if (v < min) v = min;
+      if (v > max) v = max;
+      return v;
+    }
+
+    function apply() {
+      box.style.setProperty('--cut-a', cuts[0].toFixed(2) + '%');
+      box.style.setProperty('--cut-b', cuts[1].toFixed(2) + '%');
+      handles.forEach(function (h, i) {
+        var min = i === 0 ? 0 : cuts[0] + GAP;
+        var max = i === 0 ? cuts[1] - GAP : 100;
+        h.setAttribute('aria-valuenow', String(Math.round(cuts[i])));
+        h.setAttribute('aria-valuemin', String(Math.round(min)));
+        h.setAttribute('aria-valuemax', String(Math.round(max)));
+      });
+      var widths = [cuts[0], cuts[1] - cuts[0], 100 - cuts[1]];
+      var boxW = box.getBoundingClientRect().width || 1;
+      labels.forEach(function (lab, i) {
+        var slicePx = widths[i] / 100 * boxW;
+        lab.classList.toggle('is-hidden', lab.offsetWidth + 18 > slicePx);
+      });
+    }
+
+    function fromPointer(e) {
+      var r = box.getBoundingClientRect();
+      if (!r.width) return cuts[0];
+      return ((e.clientX - r.left) / r.width) * 100;
+    }
+
+    handles.forEach(function (h, i) {
+      h.addEventListener('pointerdown', function (e) {
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        e.preventDefault();
+        try { h.setPointerCapture(e.pointerId); } catch (err) {}
+        h.classList.add('is-dragging');
+        cuts[i] = clamp(i, fromPointer(e));
+        apply();
+        function move(ev) {
+          cuts[i] = clamp(i, fromPointer(ev));
+          apply();
+        }
+        function up() {
+          h.classList.remove('is-dragging');
+          h.removeEventListener('pointermove', move);
+          h.removeEventListener('pointerup', up);
+          h.removeEventListener('pointercancel', up);
+        }
+        h.addEventListener('pointermove', move);
+        h.addEventListener('pointerup', up);
+        h.addEventListener('pointercancel', up);
+      });
+
+      h.addEventListener('keydown', function (e) {
+        var step = e.shiftKey ? 10 : 2;
+        var next = null;
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowDown') next = cuts[i] - step;
+        else if (e.key === 'ArrowRight' || e.key === 'ArrowUp') next = cuts[i] + step;
+        else if (e.key === 'Home') next = i === 0 ? 0 : cuts[0] + GAP;
+        else if (e.key === 'End') next = i === 0 ? cuts[1] - GAP : 100;
+        if (next === null) return;
+        e.preventDefault();
+        cuts[i] = clamp(i, next);
+        apply();
+      });
+    });
+
+    apply();
+    window.addEventListener('resize', apply);
+  });
+})();

@@ -30,7 +30,7 @@ HomePreview shows your home as a detailed, realistic 3D model that you can explo
 
 Shape the house, the garden and the rooms, and look at the result from every side.
 
-*Preview of the compare view: a sample house shown in three looks side by side, “As it is now”, “Sand and oak” and “Grey and weathered”, each with a “Keep this look” button.*
+*Preview of the compare view: a sample house shown in three looks side by side, “As it is now”, “Sand and oak” and “Grey and weathered”. Drag the dividers to compare them.*
 
 #### Compare looks
 
@@ -65,6 +65,10 @@ Place furniture from the library, from simple shapes or from your own 3D models,
 - Layers, versions and history
 
 Hide the roof or a floor, lock parts you don't want to change, keep named versions and go back to an earlier one at any time.
+
+- Share by link
+
+Creators can share their work with viewers by sending a link.
 
 *More features*
 
@@ -110,6 +114,7 @@ Whether you are building, renovating, redesigning a room or planning the garden:
 - Try furniture and layouts in the rooms, with real sizes.
 - Walk through the result and look at it at different times of day.
 - Keep versions of your ideas and go back whenever you want.
+- Share a link with family so they can look at the model.
 
 *For professionals*
 
@@ -121,6 +126,7 @@ For construction companies, architects, planners and designers who want customer
 - Show alternatives side by side, such as facade colors and materials.
 - Walk customers through the rooms and the outside.
 - Adjust the design while you talk, and keep each version.
+- Share a link with customers so they can view your work.
 
 *How it works*
 
@@ -176,7 +182,7 @@ HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erku
 
 Gestalten Sie das Haus, den Garten und die Räume und betrachten Sie das Ergebnis von allen Seiten.
 
-*Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „As it is now“, „Sand and oak“ und „Grey and weathered“, jeweils mit der Schaltfläche „Keep this look“.*
+*Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „Aktueller Stand“, „Sand und Eiche“ und „Grau und verwittert“. Ziehen Sie die Trennlinien, um sie zu vergleichen.*
 
 #### Varianten vergleichen
 
@@ -211,6 +217,10 @@ Platzieren Sie Möbel aus der Bibliothek, aus einfachen Formen oder aus eigenen 
 - Ebenen, Versionen und Verlauf
 
 Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.
+
+- Per Link teilen
+
+Wer ein Modell erstellt, kann es mit einem Link einfach mit anderen teilen.
 
 *Weitere Funktionen*
 
@@ -256,6 +266,7 @@ Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: Probiere
 - Probieren Sie Möbel und Aufteilungen in den Räumen aus, mit echten Größen.
 - Gehen Sie durch das Ergebnis und betrachten Sie es zu verschiedenen Tageszeiten.
 - Behalten Sie Versionen Ihrer Ideen und kehren Sie jederzeit zurück.
+- Teilen Sie einen Link mit der Familie, damit sie das Modell ansehen kann.
 
 *Für Profis*
 
@@ -267,6 +278,7 @@ Für Baufirmen, Architektinnen und Architekten, Planerinnen und Planer sowie Des
 - Zeigen Sie Alternativen nebeneinander, etwa Fassadenfarben und Materialien.
 - Gehen Sie mit Ihren Kunden durch die Räume und um das Haus.
 - Passen Sie den Entwurf im Gespräch an und behalten Sie jede Version.
+- Teilen Sie einen Link mit Ihren Kunden, damit sie Ihre Arbeit ansehen können.
 
 *So funktioniert es*
 
@@ -352,6 +364,7 @@ All logo versions, including mono and print PDFs, are in the press kit. Please u
 - Photo mode: still pictures of the view in full detail, up to 4K
 - Layers and history: layers with groups, hide and lock; named versions; go back to an earlier version; compare two versions
 - Working together: organizations with invites, so several people can work on or look at the same projects
+- Share by link: creators can share their work with viewers by sending a link
 
 ### More features
 
@@ -442,6 +455,7 @@ Alle Logo-Versionen, auch einfarbige und PDFs für den Druck, sind in der Presse
 - Fotomodus: Standbilder der Ansicht in voller Detailtiefe, bis zu 4K
 - Ebenen und Verlauf: Ebenen mit Gruppen, Ausblenden und Sperren; benannte Versionen; zu einer früheren Version zurückgehen; zwei Versionen vergleichen
 - Gemeinsam arbeiten: Organisationen mit Einladungen, damit mehrere Personen an denselben Projekten arbeiten oder sie ansehen können
+- Per Link teilen: Wer ein Modell erstellt, kann es mit einem Link einfach mit anderen teilen
 
 ### Weitere Funktionen
 

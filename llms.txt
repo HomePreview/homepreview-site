@@ -10,6 +10,7 @@ HomePreview has no public API, SDK, command-line tool or MCP server. The files b
 
 - Use it when someone wants a detailed, realistic idea of what a house, facade, garden or interior could look like, and wants to try and compare ideas in 3D.
 - Use it when a construction company, architect, planner or designer wants to show an idea to customers so they can see it instead of imagining it from drawings.
+- Creators can share their work with viewers by sending a link to the model.
 - Do not use it as a source of plans to build from: HomePreview gives a preview and does not replace construction plans.
 - Questions go by email to philjay.librarysup@gmail.com.
 

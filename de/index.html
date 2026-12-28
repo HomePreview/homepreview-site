@@ -151,8 +151,15 @@
 
         <div class="big-features">
           <article class="big-feature">
-            <figure class="big-media">
-              <img src="../assets/img/feature-compare-looks.jpg" width="1400" height="673" alt="Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „As it is now“, „Sand and oak“ und „Grey and weathered“, jeweils mit der Schaltfläche „Keep this look“." loading="lazy">
+            <figure class="big-media look-compare" data-look-compare role="group" aria-label="Vorschau der Vergleichsansicht: ein Beispielhaus in drei Varianten nebeneinander, „Aktueller Stand“, „Sand und Eiche“ und „Grau und verwittert“. Ziehen Sie die Trennlinien, um sie zu vergleichen.">
+              <img class="look-base" src="../assets/img/feature-look-now.jpg" width="1400" height="673" alt="" loading="lazy" draggable="false">
+              <img class="look-layer look-sand" src="../assets/img/feature-look-sand.jpg" width="1400" height="673" alt="" loading="lazy" draggable="false">
+              <img class="look-layer look-grey" src="../assets/img/feature-look-grey.jpg" width="1400" height="673" alt="" loading="lazy" draggable="false">
+              <div class="look-handle" data-cut="0" role="slider" tabindex="0" aria-orientation="vertical" aria-label="Trennlinie zwischen „Aktueller Stand“ und „Sand und Eiche“" aria-valuemin="0" aria-valuemax="100" aria-valuenow="33"><span class="look-knob" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 13l-5 5 5 5M22 13l5 5-5 5"/></svg></span></div>
+              <div class="look-handle" data-cut="1" role="slider" tabindex="0" aria-orientation="vertical" aria-label="Trennlinie zwischen „Sand und Eiche“ und „Grau und verwittert“" aria-valuemin="0" aria-valuemax="100" aria-valuenow="67"><span class="look-knob" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 13l-5 5 5 5M22 13l5 5-5 5"/></svg></span></div>
+              <span class="look-label" data-slice="0">Aktueller Stand</span>
+              <span class="look-label" data-slice="1">Sand und Eiche</span>
+              <span class="look-label" data-slice="2">Grau und verwittert</span>
             </figure>
             <div class="big-copy">
               <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/><path d="M5.5 9h3M15.5 9h3"/></svg></div>
@@ -201,6 +208,10 @@
             <li>
               <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 4.5-9 4.5-9-4.5z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></svg></div>
               <div><h4>Ebenen, Versionen und Verlauf</h4><p>Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht ändern möchten, behalten Sie benannte Versionen und kehren Sie jederzeit zu einer früheren zurück.</p></div>
+            </li>
+            <li>
+              <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg></div>
+              <div><h4>Per Link teilen</h4><p>Wer ein Modell erstellt, kann es mit einem Link einfach mit anderen teilen.</p></div>
             </li>
           </ul>
         </div>
@@ -273,6 +284,7 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><span>Probieren Sie Möbel und Aufteilungen in den Räumen aus, mit echten Größen.</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><span>Gehen Sie durch das Ergebnis und betrachten Sie es zu verschiedenen Tageszeiten.</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><span>Behalten Sie Versionen Ihrer Ideen und kehren Sie jederzeit zurück.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><span>Teilen Sie einen Link mit der Familie, damit sie das Modell ansehen kann.</span></li>
             </ul>
             <a class="btn btn-secondary" href="https://app.home-preview.org/" target="_blank" rel="noopener noreferrer">App öffnen</a>
           </article>
@@ -286,6 +298,7 @@
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><span>Zeigen Sie Alternativen nebeneinander, etwa Fassadenfarben und Materialien.</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><span>Gehen Sie mit Ihren Kunden durch die Räume und um das Haus.</span></li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><span>Passen Sie den Entwurf im Gespräch an und behalten Sie jede Version.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke-width="1.6" opacity=".35"/><path d="m7.8 12.3 2.8 2.8 5.6-5.9"/></svg><span>Teilen Sie einen Link mit Ihren Kunden, damit sie Ihre Arbeit ansehen können.</span></li>
             </ul>
             <a class="btn btn-secondary" href="https://app.home-preview.org/" target="_blank" rel="noopener noreferrer">App öffnen</a>
           </article>

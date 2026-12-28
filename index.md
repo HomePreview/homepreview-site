@@ -20,7 +20,7 @@ HomePreview shows your home as a detailed, realistic 3D model that you can explo
 
 Shape the house, the garden and the rooms, and look at the result from every side.
 
-*Preview of the compare view: a sample house shown in three looks side by side, “As it is now”, “Sand and oak” and “Grey and weathered”, each with a “Keep this look” button.*
+*Preview of the compare view: a sample house shown in three looks side by side, “As it is now”, “Sand and oak” and “Grey and weathered”. Drag the dividers to compare them.*
 
 ### Compare looks
 
@@ -55,6 +55,10 @@ Place furniture from the library, from simple shapes or from your own 3D models,
 - Layers, versions and history
 
 Hide the roof or a floor, lock parts you don't want to change, keep named versions and go back to an earlier one at any time.
+
+- Share by link
+
+Creators can share their work with viewers by sending a link.
 
 *More features*
 
@@ -100,6 +104,7 @@ Whether you are building, renovating, redesigning a room or planning the garden:
 - Try furniture and layouts in the rooms, with real sizes.
 - Walk through the result and look at it at different times of day.
 - Keep versions of your ideas and go back whenever you want.
+- Share a link with family so they can look at the model.
 
 *For professionals*
 
@@ -111,6 +116,7 @@ For construction companies, architects, planners and designers who want customer
 - Show alternatives side by side, such as facade colors and materials.
 - Walk customers through the rooms and the outside.
 - Adjust the design while you talk, and keep each version.
+- Share a link with customers so they can view your work.
 
 *How it works*
 
