@@ -1,21 +1,18 @@
 <!-- Markdown version of https://home-preview.org/de/ -->
 
-*Von Ihren Plänen zu 3D*
+*Hausmodellierung in 3D*
 
-# Pläne reinziehen. Durch Ihr Haus gehen.
+# Sehen Sie Ihr Zuhause, bevor es entsteht.
 
-Ziehen Sie einfach die Pläne hinein, die Sie schon haben: den Grundriss vom Architekten, die Küchenplanung vom Studio, das Fensterangebot. Die KI liest sie und baut daraus ein detailliertes 3D-Modell Ihres Hauses, durch das Sie gehen und das Sie anpassen können.
+HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erkunden und ändern können: das Haus, die Fassade, den Garten und die Einrichtung. Probieren Sie eine Idee aus, vergleichen Sie sie mit einer anderen und sehen Sie, wie sie wirklich aussieht.
 
-- Grundriss (PDF)
-- Küchenplanung
-- Fensterangebot
-- Gartenplan
-- Foto eines Papierplans
-- und mehr
+- Läuft im Browser
+- Für Ihre eigenen Ideen
+- Um Kunden Ideen zu zeigen
 
-*Animation: Ein Grundriss wird in HomePreview gezogen, die KI liest ihn, und ein Haus baut sich vom Fundament bis zum fertigen 3D-Modell auf.*
+*Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.*
 
-*Beispiel: Ein Grundriss wird abgelegt, und das Haus baut sich in 3D selbst auf.*
+*Vorschau eines Beispielhauses: Die Fassade wechselt die Farbe.*
 
 *Funktionen*
 

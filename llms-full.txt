@@ -6,26 +6,23 @@ Full text of the HomePreview website pages. Index: [llms.txt](https://home-previ
 
 ---
 
-## Drop in your plans. Walk through your house. (English)
+## See your home before it takes shape. (English)
 
 Source: [https://home-preview.org/](https://home-preview.org/)
 
-*From your plans to 3D*
+*Home modeling in 3D*
 
 
 
-Drag in the plans you already have: the floor plan from your architect, the kitchen plan from the studio, the window offer. AI reads them and builds a detailed 3D model of your house, ready to walk through and adjust.
+HomePreview shows your home as a detailed, realistic 3D model that you can explore and change: the house, the facade, the garden and the interior. Try an idea, compare it with another, and see how it really looks.
 
-- Floor plan (PDF)
-- Kitchen plan
-- Window offer
-- Garden plan
-- Photo of a paper plan
-- and more
+- Runs in the browser
+- For your own ideas
+- For showing ideas to customers
 
-*Animation: a floor plan is dragged into HomePreview, AI reads it, and a house builds itself from the foundation to the finished 3D model.*
+*Preview of a sample house in the HomePreview 3D view: a modern house with a dark roof, wood cladding and a terrace. The facade changes from warm white to sage green, terracotta and sand, and back to warm white.*
 
-*Example: a floor plan is dropped in, and the house builds itself in 3D.*
+*Preview of a sample house: the facade changes color.*
 
 *What it does*
 
@@ -187,26 +184,23 @@ Open HomePreview in your browser and see your home as a detailed 3D model, wheth
 
 ---
 
-## Pläne reinziehen. Durch Ihr Haus gehen. (Deutsch)
+## Sehen Sie Ihr Zuhause, bevor es entsteht. (Deutsch)
 
 Source: [https://home-preview.org/de/](https://home-preview.org/de/)
 
-*Von Ihren Plänen zu 3D*
+*Hausmodellierung in 3D*
 
 
 
-Ziehen Sie einfach die Pläne hinein, die Sie schon haben: den Grundriss vom Architekten, die Küchenplanung vom Studio, das Fensterangebot. Die KI liest sie und baut daraus ein detailliertes 3D-Modell Ihres Hauses, durch das Sie gehen und das Sie anpassen können.
+HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erkunden und ändern können: das Haus, die Fassade, den Garten und die Einrichtung. Probieren Sie eine Idee aus, vergleichen Sie sie mit einer anderen und sehen Sie, wie sie wirklich aussieht.
 
-- Grundriss (PDF)
-- Küchenplanung
-- Fensterangebot
-- Gartenplan
-- Foto eines Papierplans
-- und mehr
+- Läuft im Browser
+- Für Ihre eigenen Ideen
+- Um Kunden Ideen zu zeigen
 
-*Animation: Ein Grundriss wird in HomePreview gezogen, die KI liest ihn, und ein Haus baut sich vom Fundament bis zum fertigen 3D-Modell auf.*
+*Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.*
 
-*Beispiel: Ein Grundriss wird abgelegt, und das Haus baut sich in 3D selbst auf.*
+*Vorschau eines Beispielhauses: Die Fassade wechselt die Farbe.*
 
 *Funktionen*
 

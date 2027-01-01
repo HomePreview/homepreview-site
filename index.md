@@ -1,21 +1,18 @@
 <!-- Markdown version of https://home-preview.org/ -->
 
-*From your plans to 3D*
+*Home modeling in 3D*
 
-# Drop in your plans. Walk through your house.
+# See your home before it takes shape.
 
-Drag in the plans you already have: the floor plan from your architect, the kitchen plan from the studio, the window offer. AI reads them and builds a detailed 3D model of your house, ready to walk through and adjust.
+HomePreview shows your home as a detailed, realistic 3D model that you can explore and change: the house, the facade, the garden and the interior. Try an idea, compare it with another, and see how it really looks.
 
-- Floor plan (PDF)
-- Kitchen plan
-- Window offer
-- Garden plan
-- Photo of a paper plan
-- and more
+- Runs in the browser
+- For your own ideas
+- For showing ideas to customers
 
-*Animation: a floor plan is dragged into HomePreview, AI reads it, and a house builds itself from the foundation to the finished 3D model.*
+*Preview of a sample house in the HomePreview 3D view: a modern house with a dark roof, wood cladding and a terrace. The facade changes from warm white to sage green, terracotta and sand, and back to warm white.*
 
-*Example: a floor plan is dropped in, and the house builds itself in 3D.*
+*Preview of a sample house: the facade changes color.*
 
 *What it does*
 
