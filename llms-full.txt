@@ -6,23 +6,26 @@ Full text of the HomePreview website pages. Index: [llms.txt](https://home-previ
 
 ---
 
-## See your home before it takes shape. (English)
+## Drop in your plans. Walk through your house. (English)
 
 Source: [https://home-preview.org/](https://home-preview.org/)
 
-*Home modeling in 3D*
+*From your plans to 3D*
 
 
 
-HomePreview shows your home as a detailed, realistic 3D model that you can explore and change: the house, the facade, the garden and the interior. Try an idea, compare it with another, and see how it really looks.
+Drag in the plans you already have: the floor plan from your architect, the kitchen plan from the studio, the window offer. AI reads them and builds a detailed 3D model of your house, ready to walk through and adjust.
 
-- Runs in the browser
-- For your own ideas
-- For showing ideas to customers
+- Floor plan (PDF)
+- Kitchen plan
+- Window offer
+- Garden plan
+- Photo of a paper plan
+- and more
 
-*Preview of a sample house in the HomePreview 3D view: a modern house with a dark roof, wood cladding and a terrace. The facade changes from warm white to sage green, terracotta and sand, and back to warm white.*
+*Animation: a floor plan is dragged into HomePreview, AI reads it, and a house builds itself from the foundation to the finished 3D model.*
 
-*Preview of a sample house: the facade changes color.*
+*Example: a floor plan is dropped in, and the house builds itself in 3D.*
 
 *What it does*
 
@@ -70,9 +73,29 @@ Hide the roof or a floor, lock parts you don't want to change, keep named versio
 
 Creators can share their work with viewers by sending a link.
 
+*From rough plans to finished house*
+
+### Drop in your plans and watch your house come together.
+
+Start with your rough plans, step inside, apply your style and add rooms and furniture. AI turns the documents you already have into a finished house you can walk through, with no modelling by hand.
+
+- 1 · Floor plan + elevation Drop in your rough plans The floor plan and elevation give the house its shape.
+
+- 2 · Inside view Step inside The roof lifts off and you look into the rooms.
+
+- 3 · Style sheet + window offer Apply your style Floors, wall colours, windows and facade materials.
+
+- 4 · Kitchen plan + furniture Add rooms and furniture The kitchen plan places the kitchen, and furniture fills the rooms.
+
+- 5 · Finished Your finished house See it as a 3D model, then as a realistic rendering you can walk through.
+
+Each document makes the model more complete. You just drop it in.
+
+*Start with your rough plans, step inside, apply your style and add rooms and furniture. AI turns the documents you already have into a finished house you can walk through, with no modelling by hand.*
+
 *More features*
 
-### Start from your plans, see the surroundings, chat with Claude.
+### See the surroundings, chat with Claude and add objects from a link.
 
 #### Change your house by chatting with Claude
 
@@ -88,9 +111,9 @@ In HomePreview
 
 The living room walls turn light green in the 3D view.
 
-#### Start from your plans
+#### Keep up with plan changes
 
-Bring in a floor plan as a PDF, DWG or DXF file. HomePreview proposes a 3D model from it, and you review the proposal before it is applied. When a new version of the plan arrives, you check the differences one by one.
+Bring in a floor plan as a PDF, DWG or DXF file, and when a new version of the plan arrives, check the differences one by one before they are applied.
 
 #### See the surroundings
 
@@ -108,7 +131,9 @@ Add furniture and objects from a product page or a photo.
 
 #### Plan and explore ideas yourself
 
-Whether you are building, renovating, redesigning a room or planning the garden: try things out in 3D before you decide, at your own pace.
+Got plans from your architect and kitchen studio? Drop them in.
+
+Whether you are building, renovating, redesigning a room or planning the garden: HomePreview turns your plans into a 3D model, and you try things out before you decide, at your own pace.
 
 - See how a facade color, a new window or a different floor really looks.
 - Try furniture and layouts in the rooms, with real sizes.
@@ -120,6 +145,8 @@ Whether you are building, renovating, redesigning a room or planning the garden:
 *For professionals*
 
 #### Show your ideas to your customers
+
+Turn the plans you already have into a sales showcase in minutes.
 
 For construction companies, architects, planners and designers who want customers to see an idea clearly, instead of imagining it from drawings.
 
@@ -160,23 +187,26 @@ Open HomePreview in your browser and see your home as a detailed 3D model, wheth
 
 ---
 
-## Sehen Sie Ihr Zuhause, bevor es entsteht. (Deutsch)
+## Pläne reinziehen. Durch Ihr Haus gehen. (Deutsch)
 
 Source: [https://home-preview.org/de/](https://home-preview.org/de/)
 
-*Hausmodellierung in 3D*
+*Von Ihren Plänen zu 3D*
 
 
 
-HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erkunden und ändern können: das Haus, die Fassade, den Garten und die Einrichtung. Probieren Sie eine Idee aus, vergleichen Sie sie mit einer anderen und sehen Sie, wie sie wirklich aussieht.
+Ziehen Sie einfach die Pläne hinein, die Sie schon haben: den Grundriss vom Architekten, die Küchenplanung vom Studio, das Fensterangebot. Die KI liest sie und baut daraus ein detailliertes 3D-Modell Ihres Hauses, durch das Sie gehen und das Sie anpassen können.
 
-- Läuft im Browser
-- Für Ihre eigenen Ideen
-- Um Kunden Ideen zu zeigen
+- Grundriss (PDF)
+- Küchenplanung
+- Fensterangebot
+- Gartenplan
+- Foto eines Papierplans
+- und mehr
 
-*Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.*
+*Animation: Ein Grundriss wird in HomePreview gezogen, die KI liest ihn, und ein Haus baut sich vom Fundament bis zum fertigen 3D-Modell auf.*
 
-*Vorschau eines Beispielhauses: Die Fassade wechselt die Farbe.*
+*Beispiel: Ein Grundriss wird abgelegt, und das Haus baut sich in 3D selbst auf.*
 
 *Funktionen*
 
@@ -224,9 +254,29 @@ Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht än
 
 Wer ein Modell erstellt, kann es mit einem Link einfach mit anderen teilen.
 
+*Von groben Plänen zum fertigen Haus*
+
+### Pläne ablegen und zusehen, wie Ihr Haus entsteht.
+
+Beginnen Sie mit Ihren groben Plänen, gehen Sie hinein, wählen Sie Ihren Stil und richten Sie die Räume ein. Die KI macht aus den Unterlagen, die Sie schon haben, ein fertiges Haus zum Durchgehen, ganz ohne Modellieren von Hand.
+
+- 1 · Grundriss + Ansicht Grobe Pläne ablegen Grundriss und Ansicht geben dem Haus seine Form.
+
+- 2 · Innenansicht Hineingehen Das Dach hebt sich, und Sie sehen die Räume von innen.
+
+- 3 · Stilblatt + Fensterangebot Stil anwenden Böden, Wandfarben, Fenster und Fassadenmaterialien.
+
+- 4 · Küchenplanung + Möbel Räume einrichten und möblieren Die Küchenplanung setzt die Küche ein, Möbel füllen die Räume.
+
+- 5 · Fertig Ihr fertiges Haus Sehen Sie es als 3D-Modell und dann als realistische Darstellung, durch die Sie gehen können.
+
+Jedes Dokument macht das Modell vollständiger. Sie legen es einfach ab.
+
+*Beginnen Sie mit Ihren groben Plänen, gehen Sie hinein, wählen Sie Ihren Stil und richten Sie die Räume ein. Die KI macht aus den Unterlagen, die Sie schon haben, ein fertiges Haus zum Durchgehen, ganz ohne Modellieren von Hand.*
+
 *Weitere Funktionen*
 
-### Mit Ihren Plänen beginnen, die Umgebung sehen, mit Claude chatten.
+### Die Umgebung sehen, mit Claude chatten und Objekte per Link ergänzen.
 
 #### Ihr Haus im Chat mit Claude ändern
 
@@ -242,9 +292,9 @@ In HomePreview
 
 Die Wände im Wohnzimmer werden in der 3D-Ansicht hellgrün.
 
-#### Mit Ihren Plänen beginnen
+#### Planänderungen nachverfolgen
 
-Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview schlägt daraus ein 3D-Modell vor, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
+Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei, und wenn eine neue Version des Plans kommt, prüfen Sie die Unterschiede einzeln, bevor sie übernommen werden.
 
 #### Die Umgebung sehen
 
@@ -262,7 +312,9 @@ Fügen Sie Möbel und Objekte von einer Produktseite oder aus einem Foto hinzu.
 
 #### Selbst planen und Ideen erkunden
 
-Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: Probieren Sie Dinge in 3D aus, bevor Sie sich entscheiden, in Ihrem eigenen Tempo.
+Sie haben Pläne vom Architekten und vom Küchenstudio? Einfach reinziehen.
+
+Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: HomePreview macht aus Ihren Plänen ein 3D-Modell, und Sie probieren alles in Ihrem eigenen Tempo aus, bevor Sie sich entscheiden.
 
 - Sehen Sie, wie eine Fassadenfarbe, ein neues Fenster oder ein anderer Boden wirklich aussieht.
 - Probieren Sie Möbel und Aufteilungen in den Räumen aus, mit echten Größen.
@@ -274,6 +326,8 @@ Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: Probiere
 *Für Profis*
 
 #### Zeigen Sie Ihren Kunden Ihre Ideen
+
+Machen Sie aus den Plänen, die Sie schon haben, in wenigen Minuten eine überzeugende Präsentation für Ihre Kunden.
 
 Für Baufirmen, Architektinnen und Architekten, Planerinnen und Planer sowie Designerinnen und Designer, deren Kunden eine Idee klar sehen sollen, statt sie sich aus Zeichnungen vorzustellen.
 

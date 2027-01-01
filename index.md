@@ -1,18 +1,21 @@
 <!-- Markdown version of https://home-preview.org/ -->
 
-*Home modeling in 3D*
+*From your plans to 3D*
 
-# See your home before it takes shape.
+# Drop in your plans. Walk through your house.
 
-HomePreview shows your home as a detailed, realistic 3D model that you can explore and change: the house, the facade, the garden and the interior. Try an idea, compare it with another, and see how it really looks.
+Drag in the plans you already have: the floor plan from your architect, the kitchen plan from the studio, the window offer. AI reads them and builds a detailed 3D model of your house, ready to walk through and adjust.
 
-- Runs in the browser
-- For your own ideas
-- For showing ideas to customers
+- Floor plan (PDF)
+- Kitchen plan
+- Window offer
+- Garden plan
+- Photo of a paper plan
+- and more
 
-*Preview of a sample house in the HomePreview 3D view: a modern house with a dark roof, wood cladding and a terrace. The facade changes from warm white to sage green, terracotta and sand, and back to warm white.*
+*Animation: a floor plan is dragged into HomePreview, AI reads it, and a house builds itself from the foundation to the finished 3D model.*
 
-*Preview of a sample house: the facade changes color.*
+*Example: a floor plan is dropped in, and the house builds itself in 3D.*
 
 *What it does*
 
@@ -60,9 +63,29 @@ Hide the roof or a floor, lock parts you don't want to change, keep named versio
 
 Creators can share their work with viewers by sending a link.
 
+*From rough plans to finished house*
+
+## Drop in your plans and watch your house come together.
+
+Start with your rough plans, step inside, apply your style and add rooms and furniture. AI turns the documents you already have into a finished house you can walk through, with no modelling by hand.
+
+- 1 · Floor plan + elevation Drop in your rough plans The floor plan and elevation give the house its shape.
+
+- 2 · Inside view Step inside The roof lifts off and you look into the rooms.
+
+- 3 · Style sheet + window offer Apply your style Floors, wall colours, windows and facade materials.
+
+- 4 · Kitchen plan + furniture Add rooms and furniture The kitchen plan places the kitchen, and furniture fills the rooms.
+
+- 5 · Finished Your finished house See it as a 3D model, then as a realistic rendering you can walk through.
+
+Each document makes the model more complete. You just drop it in.
+
+*Start with your rough plans, step inside, apply your style and add rooms and furniture. AI turns the documents you already have into a finished house you can walk through, with no modelling by hand.*
+
 *More features*
 
-## Start from your plans, see the surroundings, chat with Claude.
+## See the surroundings, chat with Claude and add objects from a link.
 
 ### Change your house by chatting with Claude
 
@@ -78,9 +101,9 @@ In HomePreview
 
 The living room walls turn light green in the 3D view.
 
-### Start from your plans
+### Keep up with plan changes
 
-Bring in a floor plan as a PDF, DWG or DXF file. HomePreview proposes a 3D model from it, and you review the proposal before it is applied. When a new version of the plan arrives, you check the differences one by one.
+Bring in a floor plan as a PDF, DWG or DXF file, and when a new version of the plan arrives, check the differences one by one before they are applied.
 
 ### See the surroundings
 
@@ -98,7 +121,9 @@ Add furniture and objects from a product page or a photo.
 
 ### Plan and explore ideas yourself
 
-Whether you are building, renovating, redesigning a room or planning the garden: try things out in 3D before you decide, at your own pace.
+Got plans from your architect and kitchen studio? Drop them in.
+
+Whether you are building, renovating, redesigning a room or planning the garden: HomePreview turns your plans into a 3D model, and you try things out before you decide, at your own pace.
 
 - See how a facade color, a new window or a different floor really looks.
 - Try furniture and layouts in the rooms, with real sizes.
@@ -110,6 +135,8 @@ Whether you are building, renovating, redesigning a room or planning the garden:
 *For professionals*
 
 ### Show your ideas to your customers
+
+Turn the plans you already have into a sales showcase in minutes.
 
 For construction companies, architects, planners and designers who want customers to see an idea clearly, instead of imagining it from drawings.
 

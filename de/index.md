@@ -1,18 +1,21 @@
 <!-- Markdown version of https://home-preview.org/de/ -->
 
-*Hausmodellierung in 3D*
+*Von Ihren Plänen zu 3D*
 
-# Sehen Sie Ihr Zuhause, bevor es entsteht.
+# Pläne reinziehen. Durch Ihr Haus gehen.
 
-HomePreview zeigt Ihr Zuhause als genaues, realistisches 3D-Modell, das Sie erkunden und ändern können: das Haus, die Fassade, den Garten und die Einrichtung. Probieren Sie eine Idee aus, vergleichen Sie sie mit einer anderen und sehen Sie, wie sie wirklich aussieht.
+Ziehen Sie einfach die Pläne hinein, die Sie schon haben: den Grundriss vom Architekten, die Küchenplanung vom Studio, das Fensterangebot. Die KI liest sie und baut daraus ein detailliertes 3D-Modell Ihres Hauses, durch das Sie gehen und das Sie anpassen können.
 
-- Läuft im Browser
-- Für Ihre eigenen Ideen
-- Um Kunden Ideen zu zeigen
+- Grundriss (PDF)
+- Küchenplanung
+- Fensterangebot
+- Gartenplan
+- Foto eines Papierplans
+- und mehr
 
-*Vorschau eines Beispielhauses in der 3D-Ansicht von HomePreview: ein modernes Haus mit dunklem Dach, Holzverkleidung und Terrasse. Die Fassade wechselt von Warmweiß zu Salbeigrün, Terrakotta und Sand und wieder zu Warmweiß.*
+*Animation: Ein Grundriss wird in HomePreview gezogen, die KI liest ihn, und ein Haus baut sich vom Fundament bis zum fertigen 3D-Modell auf.*
 
-*Vorschau eines Beispielhauses: Die Fassade wechselt die Farbe.*
+*Beispiel: Ein Grundriss wird abgelegt, und das Haus baut sich in 3D selbst auf.*
 
 *Funktionen*
 
@@ -60,9 +63,29 @@ Blenden Sie das Dach oder ein Geschoss aus, sperren Sie Teile, die Sie nicht än
 
 Wer ein Modell erstellt, kann es mit einem Link einfach mit anderen teilen.
 
+*Von groben Plänen zum fertigen Haus*
+
+## Pläne ablegen und zusehen, wie Ihr Haus entsteht.
+
+Beginnen Sie mit Ihren groben Plänen, gehen Sie hinein, wählen Sie Ihren Stil und richten Sie die Räume ein. Die KI macht aus den Unterlagen, die Sie schon haben, ein fertiges Haus zum Durchgehen, ganz ohne Modellieren von Hand.
+
+- 1 · Grundriss + Ansicht Grobe Pläne ablegen Grundriss und Ansicht geben dem Haus seine Form.
+
+- 2 · Innenansicht Hineingehen Das Dach hebt sich, und Sie sehen die Räume von innen.
+
+- 3 · Stilblatt + Fensterangebot Stil anwenden Böden, Wandfarben, Fenster und Fassadenmaterialien.
+
+- 4 · Küchenplanung + Möbel Räume einrichten und möblieren Die Küchenplanung setzt die Küche ein, Möbel füllen die Räume.
+
+- 5 · Fertig Ihr fertiges Haus Sehen Sie es als 3D-Modell und dann als realistische Darstellung, durch die Sie gehen können.
+
+Jedes Dokument macht das Modell vollständiger. Sie legen es einfach ab.
+
+*Beginnen Sie mit Ihren groben Plänen, gehen Sie hinein, wählen Sie Ihren Stil und richten Sie die Räume ein. Die KI macht aus den Unterlagen, die Sie schon haben, ein fertiges Haus zum Durchgehen, ganz ohne Modellieren von Hand.*
+
 *Weitere Funktionen*
 
-## Mit Ihren Plänen beginnen, die Umgebung sehen, mit Claude chatten.
+## Die Umgebung sehen, mit Claude chatten und Objekte per Link ergänzen.
 
 ### Ihr Haus im Chat mit Claude ändern
 
@@ -78,9 +101,9 @@ In HomePreview
 
 Die Wände im Wohnzimmer werden in der 3D-Ansicht hellgrün.
 
-### Mit Ihren Plänen beginnen
+### Planänderungen nachverfolgen
 
-Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei. HomePreview schlägt daraus ein 3D-Modell vor, und Sie prüfen den Vorschlag, bevor er übernommen wird. Kommt eine neue Version des Plans, prüfen Sie die Unterschiede einzeln.
+Laden Sie einen Grundriss als PDF-, DWG- oder DXF-Datei, und wenn eine neue Version des Plans kommt, prüfen Sie die Unterschiede einzeln, bevor sie übernommen werden.
 
 ### Die Umgebung sehen
 
@@ -98,7 +121,9 @@ Fügen Sie Möbel und Objekte von einer Produktseite oder aus einem Foto hinzu.
 
 ### Selbst planen und Ideen erkunden
 
-Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: Probieren Sie Dinge in 3D aus, bevor Sie sich entscheiden, in Ihrem eigenen Tempo.
+Sie haben Pläne vom Architekten und vom Küchenstudio? Einfach reinziehen.
+
+Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: HomePreview macht aus Ihren Plänen ein 3D-Modell, und Sie probieren alles in Ihrem eigenen Tempo aus, bevor Sie sich entscheiden.
 
 - Sehen Sie, wie eine Fassadenfarbe, ein neues Fenster oder ein anderer Boden wirklich aussieht.
 - Probieren Sie Möbel und Aufteilungen in den Räumen aus, mit echten Größen.
@@ -110,6 +135,8 @@ Ob Sie bauen, umbauen, einen Raum neu gestalten oder den Garten planen: Probiere
 *Für Profis*
 
 ### Zeigen Sie Ihren Kunden Ihre Ideen
+
+Machen Sie aus den Plänen, die Sie schon haben, in wenigen Minuten eine überzeugende Präsentation für Ihre Kunden.
 
 Für Baufirmen, Architektinnen und Architekten, Planerinnen und Planer sowie Designerinnen und Designer, deren Kunden eine Idee klar sehen sollen, statt sie sich aus Zeichnungen vorzustellen.
 
